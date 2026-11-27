@@ -1,0 +1,254 @@
+{
+  "plant": {
+    "id": "wheat",
+    "name": {
+      "en": "Wheat",
+      "hi": "गेहूँ"
+    },
+    "scientificName": "Triticum aestivum",
+    "note": {
+      "en": "Rub a finger gently over dusty leaves or check if the grain ear itself turned black.",
+      "hi": "पाउडर जैसी पत्ती पर हल्के से उंगली फेरकर रंग देखें या जाँचें कि बाली काली तो नहीं पड़ी है।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "wheat-yellow-rust",
+      "name": {
+        "en": "Yellow (Stripe) Rust",
+        "hi": "पीला रतुआ (येलो रस्ट)"
+      },
+      "scientificName": "Puccinia striiformis",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem"],
+        "appearances": ["powdery_coating", "yellowing", "spots"],
+        "colors": ["orange_rust", "yellow"],
+        "spreadSpeed": ["fast"],
+        "conditions": ["cool_damp", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "stripe",
+            "stripes",
+            "rust",
+            "yellow dust",
+            "orange powder",
+            "fingers",
+            "pustules",
+            "rows"
+          ],
+          "hi": [
+            "पीला रतुआ",
+            "धारियां",
+            "पीला पाउडर",
+            "उंगली पर लगना",
+            "ठंड",
+            "नमी"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A fast-moving winter fungal disease favored by cool temperatures (10–20°C) and morning dew. Tiny bright yellow-to-orange powdery pustules line up in neat parallel stripes along leaf veins. Touching an infected leaf leaves fine yellow rust dust on your fingers.",
+        "hi": "सर्दियों में ठंडे तापमान (10–20°C) और सुबह की ओस में यह फफूंद रोग तेजी से फैलता है। पत्तियों की नसों के समानांतर सीधी धारियों में चमकदार पीले-नारंगी पाउडर जैसे फफोले बनते हैं। पत्ती छूने पर उंगलियों पर हल्दी जैसा पीला पाउडर लग जाता है।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "If caught in one small pocket early, carefully cut and bag those few plants before wind carries spores across the field.",
+            "Avoid unnecessary mid-winter irrigation during foggy cold snaps to reduce canopy humidity.",
+            "Wettable sulfur (2–3 g per litre) can offer mild suppression when organic management is required, though severe outbreaks usually require rapid systemic action."
+          ],
+          "hi": [
+            "यदि शुरुआती अवस्था में केवल एक छोटे हिस्से में दिखे, तो हवा से फैलने से पहले उन पौधों को सावधानी से काटकर थैले में भरकर हटा दें।",
+            "ठंडे और कोहरे वाले दिनों में अनावश्यक सिंचाई न करें।",
+            "जैविक खेती में घुलनशील गंधक (2–3 ग्राम प्रति लीटर) कुछ हद तक रोकथाम करता है, हालांकि तेज प्रकोप में त्वरित नियंत्रण जरूरी होता है।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray Propiconazole 25% EC (1 ml per litre of water) or Tebuconazole 25.9% EC (1 ml per litre) immediately across the affected patch and a 5-metre buffer around it.",
+            "One timely spray typically halts spread for 2–3 weeks; re-check after 14 days."
+          ],
+          "hi": [
+            "लक्षण दिखते ही प्रभावित हिस्से और उसके चारों ओर 5 मीटर के दायरे में प्रोपिकोनाजोल 25% EC (1 मिली प्रति लीटर पानी) या टेबुकोनाजोल 25.9% EC (1 मिली प्रति लीटर) का छिड़काव करें।",
+            "एक समयबद्ध छिड़काव सामान्यतः 2–3 सप्ताह तक फैलाव रोक देता है; 14 दिन बाद दोबारा निरीक्षण करें।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Sow yellow-rust resistant wheat varieties recommended for your zone.",
+          "Scout shaded areas near trees and field edges weekly from January onward.",
+          "Avoid sowing a single susceptible variety across every plot."
+        ],
+        "hi": [
+          "अपने क्षेत्र के लिए अनुशंसित पीला रतुआ प्रतिरोधी गेहूँ की किस्में बोएँ।",
+          "जनवरी से ही पेड़ों की छाया वाले हिस्सों और खेत के किनारों की साप्ताहिक जाँच करें।",
+          "सारे खेत में एक ही संवेदनशील किस्म न बोकर विविध किस्में लगाएँ।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Report yellow rust immediately to your local agricultural office—windborne spores travel kilometres overnight and regional advisories track new rust strains.",
+        "hi": "पीला रतुआ दिखते ही नजदीकी कृषि विभाग को सूचित करें—इसके कण हवा से कई किलोमीटर दूर तक फैलते हैं और नए स्ट्रेन की निगरानी जरूरी होती है।"
+      }
+    },
+    {
+      "id": "wheat-powdery-mildew",
+      "name": {
+        "en": "Powdery Mildew",
+        "hi": "चूर्णिल आसिता (पाउडरी मिल्ड्यू)"
+      },
+      "scientificName": "Blumeria graminis",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem"],
+        "appearances": ["powdery_coating", "yellowing", "curling"],
+        "colors": ["white_gray", "yellow"],
+        "spreadSpeed": ["moderate"],
+        "conditions": ["cool_damp", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "white powder",
+            "flour",
+            "talcum",
+            "fuzzy",
+            "grayish",
+            "upper leaf",
+            "wipe off"
+          ],
+          "hi": [
+            "सफेद पाउडर",
+            "आटा जैसा",
+            "भूरा सफेद",
+            "पत्ती मुड़ना",
+            "पाउडरी मिल्ड्यू"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A surface fungal disease appearing as fluffy white-to-pale-gray powdery patches (like dusted flour) on the upper side of lower leaves and sheaths. Unlike rust, it does not form neat yellow stripes and rubs off easily, leaving yellowed tissue underneath.",
+        "hi": "यह सतही फफूंद रोग निचली पत्तियों और तनों पर सफेद या हल्के भूरे आटे जैसे पाउडर के धब्बों के रूप में दिखता है। रतुआ के विपरीत इसमें पीली धारियाँ नहीं होतीं और सफेद पाउडर पोंछने पर आसानी से छूट जाता है, जिसके नीचे की पत्ती पीली दिखती है।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Spray wettable sulfur 80% WP (2 g per litre of water) thoroughly over shaded lower foliage in cool morning or late afternoon hours.",
+            "Avoid excess nitrogen fertilization, which produces soft, dense leaves susceptible to mildew.",
+            "A potassium bicarbonate or dilute milk-water spray (1 part milk to 9 parts water) can slow light early patches on small plots."
+          ],
+          "hi": [
+            "सुबह या शाम के समय निचली छायादार पत्तियों पर घुलनशील गंधक 80% WP (2 ग्राम प्रति लीटर पानी) का छिड़काव करें।",
+            "अधिक नाइट्रोजन खाद न डालें, क्योंकि इससे पत्तियाँ अधिक मुलायम और घनी होकर रोग के प्रति संवेदनशील हो जाती हैं।",
+            "छोटे खेतों में शुरुआती हल्के धब्बों पर पोटैशियम बाइकार्बोनेट या पतले दूध-पानी (1:9) का छिड़काव लाभकारी हो सकता है।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "If mildew spreads onto upper leaves and flag leaf before heading, spray Triadimefon 25% WP (1 g per litre) or Propiconazole 25% EC (1 ml per litre).",
+            "Do not spray sulfur during hot sunny afternoons above 30°C to avoid leaf scorch."
+          ],
+          "hi": [
+            "यदि बाली निकलने से पहले रोग ऊपरी पत्तियों और झंडा पत्ती तक पहुँच जाए, तो ट्राइएडिमेफॉन 25% WP (1 ग्राम प्रति लीटर) या प्रोपिकोनाजोल 25% EC (1 मिली प्रति लीटर) का छिड़काव करें।",
+            "30°C से अधिक तेज धूप में गंधक का छिड़काव न करें वरना पत्तियाँ झुलस सकती हैं।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Maintain recommended seed rate so the wheat stand is not overly thick and stagnant.",
+          "Balance nitrogen with phosphorus and potassium at sowing.",
+          "Grow moderately resistant varieties in humid foothill or river-valley zones."
+        ],
+        "hi": [
+          "बुवाई में अनुशंसित बीज दर का ही उपयोग करें ताकि फसल बहुत घनी न हो और हवा का संचार बना रहे।",
+          "बुवाई के समय नाइट्रोजन के साथ फॉस्फोरस और पोटाश का संतुलन रखें।",
+          "अधिक नमी वाले तराई या नदी-घाटी क्षेत्रों में सहिष्णु किस्में बोएँ।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Seek advice if white patches turn gray-brown with tiny black dots and climb onto the grain heads during flowering.",
+        "hi": "यदि सफेद धब्बे काले-भूरे बिंदुओं में बदलकर फूल आने के समय बालियों तक पहुँच जाएँ, तो कृषि विशेषज्ञ से सलाह लें।"
+      }
+    },
+    {
+      "id": "wheat-loose-smut",
+      "name": {
+        "en": "Loose Smut",
+        "hi": "अनावृत कंडुआ (लूज़ स्मट)"
+      },
+      "scientificName": "Ustilago tritici",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["fruit", "stem"],
+        "appearances": ["powdery_coating", "spots"],
+        "colors": ["black", "brown"],
+        "spreadSpeed": ["slow", "moderate"],
+        "conditions": ["normal", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "black head",
+            "black ear",
+            "soot",
+            "charcoal",
+            "smut",
+            "grain replaced",
+            "black powder",
+            "spike"
+          ],
+          "hi": [
+            "काली बाली",
+            "कंडुआ",
+            "कोयले जैसा",
+            "काला पाउडर",
+            "दाने काले",
+            "लूज स्मट"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A seed-borne fungus that hides silently inside the wheat seed until heading. Affected plants emerge slightly early, with the entire grain ear replaced by a loose mass of black, sooty spore powder that blows away in the wind onto neighboring flowers, infecting next season's seeds.",
+        "hi": "यह बीज-जनित फफूंद रोग बुवाई से लेकर बाली निकलने तक पौधे के भीतर छिपा रहता है। बाली निकलते समय पूरे दाने की जगह काला कोयले जैसा पाउडर बन जाता है, जो हवा में उड़कर पास की स्वस्थ बालियों के फूलों को संक्रमित कर अगले मौसम के बीज खराब कर देता है।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Carefully slip a paper or cloth bag over each black smutted ear BEFORE the powder blows away, cut the stem below, and burn or bury it.",
+            "Do not save seed for next season from any field that showed smutted heads.",
+            "Before next sowing, use solar seed treatment (soak seed 4 hours in cool water, then dry in hot midday summer sun for 4–5 hours) or Trichoderma seed dressing."
+          ],
+          "hi": [
+            "काला पाउडर हवा में उड़ने से पहले प्रत्येक काली बाली पर सावधानी से कागज या कपड़े की थैली चढ़ाकर नीचे से काटें और जला दें या दबा दें।",
+            "जिस खेत में कंडुआ दिखा हो, उससे अगले साल के लिए बीज बिल्कुल न रखें।",
+            "अगली बुवाई से पहले बीज का सौर उपचार करें (मई-जून की तेज धूप में बीज को 4 घंटे ठंडे पानी में भिगोकर 4–5 घंटे तेज धूप में सुखाएँ)।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Foliar sprays in the standing crop CANNOT cure loose smut because the fungus lives inside the embryo.",
+            "Prevention for next season is strictly seed treatment before sowing with Carboxin + Thiram (2 g per kg seed) or Tebuconazole 2% DS (1 g per kg seed)."
+          ],
+          "hi": [
+            "खड़ी फसल पर किसी भी रासायनिक छिड़काव से अनावृत कंडुआ ठीक नहीं होता, क्योंकि फफूंद बीज के भीतर से आती है।",
+            "अगली बुवाई से पहले बीज को कार्बोक्सिन + थिरम (2 ग्राम प्रति किलो बीज) या टेबुकोनाजोल 2% DS (1 ग्राम प्रति किलो बीज) से उपचारित करना ही इसका पक्का इलाज है।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Always treat farm-saved wheat seed with a systemic seed dresser or solar treatment before sowing.",
+          "Replace farm-saved seed with certified foundation seed every 3–4 years.",
+          "Rogue out black heads early on calm mornings before wind disperses spores."
+        ],
+        "hi": [
+          "घर के रखे गेहूँ के बीज को बुवाई से पहले हमेशा प्रणालीगत फफूंदनाशी या सौर उपचार से शोधित करें।",
+          "हर 3–4 साल में प्रमाणित नया बीज बदलें।",
+          "शांत सुबह के समय हवा चलने से पहले काली बालियों को खेत से निकाल दें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "If more than 2–5% of heads are smutted, replace your entire seed stock next season and ask a seed certification center for clean seed.",
+        "hi": "यदि खेत की 2–5% से अधिक बालियाँ काली दिखें, तो अगले मौसम में पूरा बीज बदल दें और बीज प्रमाणन केंद्र से स्वस्थ बीज लें।"
+      }
+    }
+  ]
+}

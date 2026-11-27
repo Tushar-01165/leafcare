@@ -1,0 +1,255 @@
+{
+  "plant": {
+    "id": "rice",
+    "name": {
+      "en": "Rice (Paddy)",
+      "hi": "धान"
+    },
+    "scientificName": "Oryza sativa",
+    "note": {
+      "en": "Check the leaf blades, the sheath near the water line, and the neck below the panicle.",
+      "hi": "पत्ती की सतह, पानी के स्तर के पास तने का आवरण (शीथ) और बाली की गर्दन देखें।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "rice-blast",
+      "name": {
+        "en": "Rice Blast",
+        "hi": "धान का झोंका रोग (ब्लास्ट)"
+      },
+      "scientificName": "Magnaporthe oryzae",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem"],
+        "appearances": ["spots", "wilting"],
+        "colors": ["white_gray", "brown", "black"],
+        "spreadSpeed": ["fast", "moderate"],
+        "conditions": ["humid_rainy", "cool_damp"],
+        "keywords": {
+          "en": [
+            "diamond",
+            "spindle",
+            "eye shaped",
+            "gray center",
+            "neck rot",
+            "white panicle",
+            "empty grain",
+            "blast"
+          ],
+          "hi": [
+            "झोंका",
+            "आंख जैसे धब्बे",
+            "सफेद केंद्र",
+            "गर्दन सड़न",
+            "खाली बाली",
+            "ब्लास्ट"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A serious fungal disease causing diamond- or spindle-shaped lesions with grayish-white centers and reddish-brown margins on leaves. If it attacks the node just below the grain panicle ('neck blast'), the neck turns dark brown-black and the panicle snaps or turns chalky white with empty grains.",
+        "hi": "यह गंभीर फफूंद रोग पत्तियों पर आँख या हीरे के आकार के धब्बे बनाता है, जिनका बीच का हिस्सा राख-सफेद और किनारा लाल-भूरा होता है। यदि यह बाली के ठीक नीचे की गर्दन ('नेक ब्लास्ट') पर हमला करे, तो गर्दन काली पड़कर टूट जाती है और बाली के दाने खाली रह जाते हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Avoid draining the field completely during leaf blast—keep shallow standing water (2–5 cm) if available, as dry soil stresses rice and worsens blast.",
+            "Stop any planned urea top-dressing immediately, since excess nitrogen fuels blast rapidly.",
+            "Spray Pseudomonas fluorescens (10 g per litre) or neem-based formulation at early leaf spot stage."
+          ],
+          "hi": [
+            "रोग दिखने पर खेत से पानी पूरी तरह न सुखाएँ; संभव हो तो 2–5 सेमी हल्का पानी बनाए रखें क्योंकि सूखापन झोंका रोग बढ़ाता है।",
+            "तुरंत यूरिया का अतिरिक्त छिड़काव बंद करें, क्योंकि अधिक नाइट्रोजन इस रोग को तेजी से बढ़ाती है।",
+            "शुरुआती धब्बों पर स्यूडोमोनास फ्लोरेसेंस (10 ग्राम प्रति लीटर) का छिड़काव करें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray Tricyclazole 75% WP (0.6 g per litre of water) or Isoprothiolane 40% EC (1.5 ml per litre) at early leaf lesions or before booting if neck blast threatens.",
+            "Ensure thorough coverage of upper leaves and panicle necks."
+          ],
+          "hi": [
+            "प्रारंभिक पत्तियों पर या गभोट (बूटिंग) अवस्था में ट्राईसाइक्लाजोल 75% WP (0.6 ग्राम प्रति लीटर पानी) या आइसोप्रोथियोलेन 40% EC (1.5 मिली प्रति लीटर) का छिड़काव करें।",
+            "ऊपरी पत्तियों और बाली की गर्दन पर दवा अच्छी तरह पड़नी चाहिए।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Split nitrogen (urea) into 3 smaller doses rather than applying one heavy dose.",
+          "Treat seeds with Trichoderma or Pseudomonas before nursery sowing, and use blast-tolerant varieties.",
+          "Remove grassy bund weeds that harbor spores between seasons."
+        ],
+        "hi": [
+          "यूरिया को एक साथ भारी मात्रा में न देकर 3 छोटे हिस्सों में बाँटकर डालें।",
+          "बुवाई से पहले बीज को ट्राइकोडर्मा या स्यूडोमोनास से उपचारित करें और झोंका-रोधी किस्में चुनें।",
+          "खेत की मेड़ों पर उगी घास साफ रखें जहाँ फफूंद के बीजाणु पनपते हैं।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Consult your extension officer immediately if lesions appear near the panicle neck during flowering—neck blast requires urgent timing to save grain filling.",
+        "hi": "यदि फूल आने के समय बाली की गर्दन के पास काले धब्बे दिखें, तो दाने बचाने के लिए तुरंत कृषि अधिकारी से सलाह लें।"
+      }
+    },
+    {
+      "id": "rice-bacterial-blight",
+      "name": {
+        "en": "Bacterial Leaf Blight",
+        "hi": "जीवाणु पत्ती झुलसा"
+      },
+      "scientificName": "Xanthomonas oryzae pv. oryzae",
+      "category": "bacterial",
+      "symptoms": {
+        "parts": ["leaves"],
+        "appearances": ["yellowing", "wilting", "spots"],
+        "colors": ["yellow", "white_gray", "brown"],
+        "spreadSpeed": ["fast"],
+        "conditions": ["humid_rainy", "overwatered"],
+        "keywords": {
+          "en": [
+            "wavy",
+            "leaf tip",
+            "margin",
+            "straw",
+            "kresek",
+            "bacterial ooze",
+            "storm",
+            "wind"
+          ],
+          "hi": [
+            "लहरदार किनारे",
+            "पत्ती की नोक",
+            "पीली धारियां",
+            "भूसा जैसा",
+            "क्रेसेक",
+            "आंधी बारिश"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A bacterial infection often triggered after heavy rainstorms or strong winds that bruise leaves. Pale yellow, water-soaked wavy stripes run down from the leaf tip and edges, turning straw-colored and dry. In young transplanted rice, it can cause whole-hill wilting ('kresek').",
+        "hi": "तेज हवा या बारिश के बाद पत्तियों में लगी चोटों से यह जीवाणु रोग तेजी से फैलता है। पत्ती की नोक और किनारों से लहरदार पीली धारियाँ नीचे की ओर बढ़ती हैं जो बाद में भूसे जैसी सूख जाती हैं। रोपाई के तुरंत बाद लगने पर पूरा पौधा मुरझा ('क्रेसेक') सकता है।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Drain excess standing water from the paddy field temporarily and pause nitrogen application.",
+            "Avoid walking through wet diseased plots into clean plots, as bacteria spread in water droplets.",
+            "Apply fresh cow-dung slurry extract (200 g fresh dung in 10 litres water, strained and settled) or Pseudomonas bio-spray as a traditional suppressive measure."
+          ],
+          "hi": [
+            "खेत से अतिरिक्त पानी अस्थायी रूप से निकाल दें और यूरिया देना तुरंत रोक दें।",
+            "गीले रोगग्रस्त खेत से होकर स्वस्थ खेत में न जाएँ, क्योंकि पानी की बूंदों से जीवाणु फैलते हैं।",
+            "ताजे गोबर के छने हुए घोल (200 ग्राम ताजा गोबर 10 लीटर पानी में घोलकर छान लें) या स्यूडोमोनास का छिड़काव शुरुआती रोकथाम में सहायक होता है।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Check local regulations first—many regions restrict antibiotic sprays in rice. Where permitted, use Copper Hydroxide 53.8% DF (2 g per litre) to slow surface bacterial spread.",
+            "Applying a small potassium (MOP) top-dress helps strengthen leaf cell walls against further progression."
+          ],
+          "hi": [
+            "कृषि नियमों का पालन करें—कई क्षेत्रों में धान में एंटीबायोटिक प्रतिबंधित हैं। अनुमोदित होने पर कॉपर हाइड्रॉक्साइड 53.8% DF (2 ग्राम प्रति लीटर) का छिड़काव करें।",
+            "संतुलित पोटाश (MOP) की हल्की खुराक देने से पत्तियों की कोशिकाएँ मजबूत होती हैं और रोग की गति कम होती है।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Do not clip seedling leaf tips before transplanting, as open cuts let bacteria enter directly.",
+          "Keep irrigation water moving from clean fields toward affected ones, never the reverse.",
+          "Select BLB-resistant paddy varieties suited to your zone."
+        ],
+        "hi": [
+          "रोपाई से पहले पौध की पत्तियों की नोक न काटें, क्योंकि कटे सिरों से जीवाणु सीधे अंदर प्रवेश करते हैं।",
+          "सिंचाई का पानी संक्रमित खेत से स्वस्थ खेत में न जाने दें।",
+          "अपने क्षेत्र की जीवाणु झुलसा प्रतिरोधी धान किस्में लगाएँ।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Confirm with an agronomist if young transplanted hills wilt within 2–3 weeks of planting—this 'kresek' phase looks like stem borer damage and needs accurate diagnosis.",
+        "hi": "यदि रोपाई के 2–3 सप्ताह के भीतर पूरे पौधे मुरझाने लगें, तो कृषि विशेषज्ञ से जाँच कराएँ ताकि तना छेदक कीट और जीवाणु झुलसा में सही अंतर पहचाना जा सके।"
+      }
+    },
+    {
+      "id": "rice-sheath-blight",
+      "name": {
+        "en": "Sheath Blight",
+        "hi": "आवरण झुलसा (शीथ ब्लाइट)"
+      },
+      "scientificName": "Rhizoctonia solani",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["stem", "leaves"],
+        "appearances": ["spots", "yellowing"],
+        "colors": ["white_gray", "brown", "yellow"],
+        "spreadSpeed": ["moderate"],
+        "conditions": ["humid_rainy", "overwatered"],
+        "keywords": {
+          "en": [
+            "sheath",
+            "waterline",
+            "snake skin",
+            "oval",
+            "lodging",
+            "sclerotia",
+            "dense"
+          ],
+          "hi": [
+            "तना आवरण",
+            "पानी के पास",
+            "सांप की खाल",
+            "अंडाकार धब्बे",
+            "फसल गिरना",
+            "शीथ ब्लाइट"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A soil-borne fungus that thrives in dense, heavily fertilized paddy fields during warm humid weather. Oval greenish-gray spots appear on the leaf sheath right above the waterline, expanding into pale straw-white blotches with purple-brown margins (a snakeskin pattern) that weaken stems.",
+        "hi": "घनी बुवाई और अधिक उर्वरक वाले धान के खेतों में गर्म-नम मौसम के दौरान यह मिट्टी-जनित फफूंद रोग होता है। पानी के स्तर के ठीक ऊपर तने के आवरण पर अंडाकार हरे-भूरे धब्बे बनते हैं, जो बाद में साँप की केंचुली जैसे सफेद-भूरे किनारों वाले धब्बों में बदलकर पौधे को कमजोर करते हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Drain standing water for a few days to dry out the lower canopy and reduce humidity around stems.",
+            "Apply Trichoderma viride or Pseudomonas fluorescens directed toward the lower stem sheaths.",
+            "Remove floating brown fungal pellets (sclerotia) pushed against bund corners during puddling/drainage."
+          ],
+          "hi": [
+            "निचले हिस्से की नमी कम करने के लिए खेत से कुछ दिनों के लिए पानी निकाल दें।",
+            "निचले तनों की ओर लक्ष्य करके ट्राइकोडर्मा विरिडी या स्यूडोमोनास फ्लोरेसेंस का छिड़काव करें।",
+            "मेड़ों के कोनों पर तैरते हुए छोटे भूरे फफूंद कण (स्क्लेरोशिया) इकट्ठा कर नष्ट करें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray Hexaconazole 5% EC (2 ml per litre) or Validamycin 3% L (2 ml per litre) aimed directly at the base and leaf sheaths, not just the top canopy.",
+            "Apply before the disease climbs up to the flag leaf."
+          ],
+          "hi": [
+            "ऊपरी पत्तियों के बजाय सीधे पौधे के निचले आवरण (शीथ) पर हेक्साकोनाजोल 5% EC (2 मिली प्रति लीटर) या वैलिडामाइसिन 3% L (2 मिली प्रति लीटर) का छिड़काव करें।",
+            "रोग झंडा पत्ती (फ्लैग लीफ) तक पहुँचने से पहले उपचार कर लें।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Avoid overly dense transplanting; keep proper hill spacing so sunlight and air reach the waterline.",
+          "Balance nitrogen with sufficient potash and zinc.",
+          "Deep-plow crop residue after harvest instead of burning, or rotate with a dryland pulse crop."
+        ],
+        "hi": [
+          "बहुत घनी रोपाई से बचें; पौधों के बीच उचित दूरी रखें ताकि धूप और हवा तने के निचले हिस्से तक पहुँच सके।",
+          "नाइट्रोजन के साथ पर्याप्त पोटाश और जिंक का संतुलन बनाए रखें।",
+          "कटाई के बाद गहरी जुताई करें या दलहनी फसल के साथ फसल चक्र अपनाएँ।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Seek local guidance if lesions reach the flag leaf before grain filling or if patches of crop begin lodging (falling flat).",
+        "hi": "यदि दाने भरने से पहले धब्बे सबसे ऊपरी झंडा पत्ती तक पहुँच जाएँ या फसल गिरने (लॉजिंग) लगे, तो कृषि विशेषज्ञ से तुरंत सलाह लें।"
+      }
+    }
+  ]
+}

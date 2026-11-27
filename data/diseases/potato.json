@@ -1,0 +1,252 @@
+{
+  "plant": {
+    "id": "potato",
+    "name": {
+      "en": "Potato",
+      "hi": "आलू"
+    },
+    "scientificName": "Solanum tuberosum",
+    "note": {
+      "en": "Inspect both leaf undersides and one sample tuber/stem near the soil line.",
+      "hi": "पत्तियों की निचली सतह और मिट्टी के पास तने व एक कंद की जाँच करें।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "potato-late-blight",
+      "name": {
+        "en": "Late Blight",
+        "hi": "आलू का पछेती झुलसा"
+      },
+      "scientificName": "Phytophthora infestans",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem", "roots"],
+        "appearances": ["spots", "wilting"],
+        "colors": ["black", "brown", "white_gray"],
+        "spreadSpeed": ["fast"],
+        "conditions": ["cool_damp", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "water soaked",
+            "white mold",
+            "morning dew",
+            "fog",
+            "tuber rot",
+            "musty smell",
+            "blight"
+          ],
+          "hi": [
+            "पछेती झुलसा",
+            "कोहरा",
+            "सफेद परत",
+            "तेजी से फैलना",
+            "कंद सड़न",
+            "बदबू"
+          ]
+        }
+      },
+      "overview": {
+        "en": "The most destructive potato disease in cool, misty, or rainy weather. Irregular water-soaked dark brown-to-black lesions appear on leaf tips and margins, showing a delicate white powdery ring on the underside in humid mornings. Spores wash into soil and cause firm, reddish-brown dry rot inside tubers.",
+        "hi": "ठंडे, धुंधले या बारिश वाले मौसम में यह आलू का सबसे विनाशकारी रोग है। पत्तियों के किनारों पर पानी से भीगे गहरे भूरे-काले धब्बे बनते हैं, जिनके नीचे नम सुबह हल्की सफेद फफूंद दिखती है। बारिश या सिंचाई से इसके कण मिट्टी में जाकर आलू के कंदों में भी लाल-भूरा सख्त सड़न पैदा करते हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Cut and remove badly infected haulms (stems/leaves) before spores wash down onto developing tubers.",
+            "Apply copper oxychloride (2.5–3 g per litre) proactively before damp spells or every 5–7 days during fog.",
+            "Earth up soil firmly around ridges to shield tubers from washing spores."
+          ],
+          "hi": [
+            "संक्रमित पत्तियों और तनों को तुरंत काटकर खेत से बाहर हटाएँ ताकि बीजाणु नीचे कंदों तक न पहुँचें।",
+            "कोहरे या नमी वाले दिनों में कॉपर ऑक्सीक्लोराइड (2.5–3 ग्राम प्रति लीटर) का हर 5–7 दिन पर छिड़काव करें।",
+            "मेड़ों पर मिट्टी अच्छी तरह चढ़ाएँ ताकि कंद खुले न रहें और रोग से सुरक्षित रहें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray Cymoxanil + Mancozeb (2.5 g per litre) or Dimethomorph + Mancozeb immediately when weather forecasts cool fog and first spots appear.",
+            "Before harvest, if haulms are blighted, dehaulm (cut tops) 10–14 days prior to digging so tuber skins set cleanly."
+          ],
+          "hi": [
+            "कोहरे और शुरुआती धब्बे दिखते ही सायमोक्सैनिल + मैन्कोज़ेब (2.5 ग्राम प्रति लीटर) या डाइमेथोमॉर्फ + मैन्कोज़ेब का छिड़काव करें।",
+            "खुदाई से 10–14 दिन पहले संक्रमित पत्तियों (हॉल्म) को काट दें ताकि खुदाई के समय कंदों का छिलका मजबूत रहे और संक्रमण न फैले।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Always plant certified, disease-free seed tubers and discard any tuber showing sunken brown skin patches.",
+          "Avoid planting in low-lying pockets where cold fog and standing moisture linger late into the morning.",
+          "Destroy volunteer potato sprouts in nearby heaps or compost piles."
+        ],
+        "hi": [
+          "हमेशा प्रमाणित, रोग-मुक्त बीज आलू का उपयोग करें और धँसे हुए भूरे दाग वाले कंद अलग कर दें।",
+          "नीचे वाले ऐसे खेतों में बुवाई से बचें जहाँ सुबह देर तक नमी और कोहरा जमा रहता हो।",
+          "पिछली फसल के बचे हुए कंदों से उगने वाले स्वैच्छिक पौधों को नष्ट करें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Seek urgent advice from your local horticulture/KVK office if more than 10% of the field shows blackened stems or foul-smelling wet secondary rot in tubers.",
+        "hi": "यदि खेत के 10% से अधिक हिस्से में तने काले पड़ जाएँ या कंदों में बदबूदार गीली सड़न दिखने लगे, तो तुरंत नजदीकी कृषि विज्ञान केंद्र या बागवानी अधिकारी से संपर्क करें।"
+      }
+    },
+    {
+      "id": "potato-bacterial-wilt",
+      "name": {
+        "en": "Bacterial Wilt (Brown Rot)",
+        "hi": "जीवाणु मुरझान (भूरा सड़न)"
+      },
+      "scientificName": "Ralstonia solanacearum",
+      "category": "bacterial",
+      "symptoms": {
+        "parts": ["leaves", "stem", "roots"],
+        "appearances": ["wilting", "yellowing"],
+        "colors": ["brown", "yellow"],
+        "spreadSpeed": ["fast", "moderate"],
+        "conditions": ["overwatered", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "wilt",
+            "drooping",
+            "green wilt",
+            "brown ring",
+            "ooze",
+            "milky",
+            "waterlogged",
+            "cut stem"
+          ],
+          "hi": [
+            "मुरझाना",
+            "हरी पत्ती मुरझान",
+            "भूरा छल्ला",
+            "सफेद रस",
+            "जलभराव",
+            "सड़न"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A soil- and seed-borne bacterial infection that clogs the plant's water vessels. Leaves droop suddenly during warm midday hours while still green, sometimes recovering overnight before permanently wilting. Cutting the lower stem or a tuber reveals a brown inner ring that releases milky bacterial threads in a glass of clean water.",
+        "hi": "मिट्टी और बीज से फैलने वाला यह जीवाणु रोग पौधे की पानी ले जाने वाली नलियों को बंद कर देता है। दोपहर की गर्मी में हरी पत्तियाँ अचानक मुरझा जाती हैं और कुछ दिनों में पूरा पौधा सूख जाता है। तने या आलू को काटने पर अंदर भूरा छल्ला दिखता है, जिसे साफ पानी के गिलास में रखने पर दूधिया सफेद धारियाँ निकलती हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Pull out and destroy wilted plants along with clinging soil—never leave them in irrigation channels.",
+            "Stop over-irrigation immediately; let water drain from low spots so bacteria cannot swim to neighboring roots.",
+            "Drench surrounding healthy root zones with Pseudomonas fluorescens or Trichoderma + Bacillus bio-formulations to suppress soil pathogens."
+          ],
+          "hi": [
+            "मुरझाए हुए पौधों को जड़ की मिट्टी सहित उखाड़कर खेत से दूर नष्ट करें; इन्हें सिंचाई नालियों में न फेंकें।",
+            "तुरंत अतिरिक्त सिंचाई रोकें और खेत से पानी निकासी ठीक करें ताकि जीवाणु पानी के साथ पास के पौधों तक न फैलें।",
+            "आसपास के स्वस्थ पौधों की जड़ों के पास स्यूडोमोनास फ्लोरेसेंस या बैसिलस आधारित जैव-नियंत्रक का घोल डालें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "No chemical spray cures bacterial wilt inside an already infected plant.",
+            "Focus on preventing spread: sanitize cutting knives and tools in 1% bleaching powder solution, and avoid moving soil on boots or plows from the affected patch."
+          ],
+          "hi": [
+            "एक बार पौधे के भीतर जीवाणु प्रवेश कर जाने पर कोई रासायनिक छिड़काव उसे ठीक नहीं कर सकता।",
+            "फैलाव रोकने के लिए बीज काटने वाले चाकू और औजारों को 1% ब्लीचिंग पाउडर घोल से साफ करें और प्रभावित हिस्से की मिट्टी दूसरे खेत में न ले जाएँ।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Use whole small certified seed tubers rather than cut seed pieces, which easily spread bacteria.",
+          "Rotate out of potato, tomato, brinjal, and ginger for 3–4 years, preferring maize, wheat, or paddy.",
+          "Improve drainage with raised ridges and avoid furrow water flowing from infected to clean fields."
+        ],
+        "hi": [
+          "कटे हुए बीज के बजाय छोटे साबुत प्रमाणित बीज आलू बोएँ, क्योंकि चाकू से जीवाणु तेजी से फैलते हैं।",
+          "प्रभावित खेत में 3–4 साल तक आलू, टमाटर, बैंगन या अदरक न लगाएँ; इसके बजाय गेहूँ, मक्का या धान की खेती करें।",
+          "ऊँची मेड़ों और अच्छी जल-निकासी की व्यवस्था रखें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Have a local plant clinic confirm bacterial ooze before storing the harvest—infected tubers rot rapidly in warm storage and contaminate clean sacks.",
+        "hi": "फसल को भंडारण (कोल्ड स्टोर या घर) में रखने से पहले नजदीकी कृषि केंद्र से पुष्टि करा लें, क्योंकि संक्रमित कंद भंडारण में तेजी से सड़कर अन्य स्वस्थ आलुओं को भी खराब कर देते हैं।"
+      }
+    },
+    {
+      "id": "potato-early-blight",
+      "name": {
+        "en": "Early Blight",
+        "hi": "आलू का अगेती झुलसा"
+      },
+      "scientificName": "Alternaria solani",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem"],
+        "appearances": ["spots", "yellowing"],
+        "colors": ["brown", "black", "yellow"],
+        "spreadSpeed": ["slow", "moderate"],
+        "conditions": ["humid_rainy", "hot_dry", "normal"],
+        "keywords": {
+          "en": [
+            "target spot",
+            "concentric rings",
+            "older leaves",
+            "lower leaves",
+            "dry brown",
+            "stressed"
+          ],
+          "hi": [
+            "अगेती झुलसा",
+            "छल्ले",
+            "नीचे की पत्तियां",
+            "सूखे भूरे धब्बे",
+            "पीलापन"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A slower-moving fungal leaf spot disease that usually appears first on older lower leaves, especially when plants are under nitrogen stress or alternating wet-dry conditions. Spots are dry, dark brown, angular or oval, and marked by faint concentric rings.",
+        "hi": "यह धीरे बढ़ने वाला फफूंद रोग है जो आमतौर पर नीचे की पुरानी पत्तियों पर शुरू होता है, खासकर जब पौधे में पोषक तत्वों (नाइट्रोजन) की कमी हो या मौसम बारी-बारी से नम और गर्म हो। पत्तियों पर सूखे गहरे भूरे धब्बे बनते हैं जिनमें गोल छल्ले दिखाई देते हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Check plant nutrition—a light balanced organic top-dressing (vermicompost tea or well-rotted compost) helps foliage resist early blight.",
+            "Spray neem oil (3 ml per litre) or copper oxychloride (2 g per litre) focusing on lower and mid-canopy leaves.",
+            "Remove heavily yellowed bottom leaves to slow upward spore movement."
+          ],
+          "hi": [
+            "पौधों के पोषण की जाँच करें—संतुलित जैविक खाद या वर्मीकम्पोस्ट की हल्की खुराक पौधों की रोग प्रतिरोधक क्षमता बढ़ाती है।",
+            "निचली और बीच की पत्तियों पर नीम तेल (3 मिली प्रति लीटर) या कॉपर ऑक्सीक्लोराइड (2 ग्राम प्रति लीटर) का छिड़काव करें।",
+            "अत्यधिक पीली पड़ चुकी निचली पत्तियों को हटा दें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray Mancozeb 75% WP (2 g per litre) or Chlorothalonil at 10-day intervals if lesions spread above the lower third of the plant.",
+            "For persistent outbreaks, one rotation of Difenoconazole or Azoxystrobin helps protect upper tuber-filling foliage."
+          ],
+          "hi": [
+            "यदि धब्बे पौधे के निचले हिस्से से ऊपर बढ़ें, तो 10 दिन के अंतराल पर मैन्कोज़ेब 75% WP (2 ग्राम प्रति लीटर) या क्लोरोथैलोनिल का छिड़काव करें।",
+            "रोग अधिक होने पर एक बार डिफेनोकोनाज़ोल या एज़ॉक्सीस्ट्रोबिन बदलकर छिड़कें ताकि ऊपरी पत्तियाँ स्वस्थ रहें।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Avoid nitrogen deficiency during tuber bulking, as stressed plants succumb first.",
+          "Practice a 2–3 year rotation with non-solanaceous crops like pulses or cereals.",
+          "Clear away dead potato vines after harvest rather than plowing them shallowly back in."
+        ],
+        "hi": [
+          "कंद बनते समय नाइट्रोजन की कमी न होने दें, क्योंकि कमजोर पौधों पर यह रोग जल्दी लगता है।",
+          "दलहन या अनाज वाली फसलों के साथ 2–3 साल का फसल चक्र अपनाएँ।",
+          "खुदाई के बाद खेत में बचे सूखे अवशेष हटा दें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Consult an agronomist if spots turn dark, water-soaked, and spread within 48 hours—this signals Late Blight rather than Early Blight and needs faster action.",
+        "hi": "यदि धब्बे गीले, काले होकर 48 घंटों में तेजी से फैलने लगें, तो यह पछेती झुलसा हो सकता है—तुरंत कृषि विशेषज्ञ से जाँच कराएँ।"
+      }
+    }
+  ]
+}

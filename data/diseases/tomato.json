@@ -1,0 +1,258 @@
+{
+  "plant": {
+    "id": "tomato",
+    "name": {
+      "en": "Tomato",
+      "hi": "टमाटर"
+    },
+    "scientificName": "Solanum lycopersicum",
+    "note": {
+      "en": "Check lower older leaves first, then inspect stems and fruit shoulders.",
+      "hi": "पहले नीचे की पुरानी पत्तियाँ देखें, फिर तने और फल के ऊपरी हिस्से की जाँच करें।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "tomato-early-blight",
+      "name": {
+        "en": "Early Blight",
+        "hi": "अगेती झुलसा (अर्ली ब्लाइट)"
+      },
+      "scientificName": "Alternaria solani",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem", "fruit"],
+        "appearances": ["spots", "yellowing"],
+        "colors": ["brown", "black", "yellow"],
+        "spreadSpeed": ["moderate", "slow"],
+        "conditions": ["humid_rainy", "normal"],
+        "keywords": {
+          "en": [
+            "target",
+            "rings",
+            "concentric",
+            "bullseye",
+            "lower leaves",
+            "older leaves",
+            "dry spot",
+            "collar rot"
+          ],
+          "hi": [
+            "छल्ले",
+            "गोलाकार",
+            "निचली पत्तियां",
+            "पुरानी पत्तियां",
+            "भूरे धब्बे",
+            "पीलापन"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A common fungal infection caused by Alternaria solani that starts on older, lower leaves and moves upward. It produces dark brown spots with concentric rings (like a bull's-eye) surrounded by a yellow halo, thriving when warm days alternate with morning dew or rain splash.",
+        "hi": "अल्टरनेरिया सोलानाई नामक फफूंद से होने वाला यह रोग सबसे पहले नीचे की पुरानी पत्तियों पर शुरू होता है और ऊपर बढ़ता है। इसमें भूरे-काले धब्बों के भीतर गोल छल्ले और चारों ओर पीला घेरा बनता है। गर्म दिन और ओस या बारिश की छींटें इसे तेजी से फैलाती हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Prune off affected lower leaves cleanly with shears and dispose of them away from the field—do not compost.",
+            "Spray neem oil (3 ml per litre of water with a few drops of mild soap) or copper oxychloride approved for organic use every 7 days in the evening.",
+            "Apply a thin mulch of dry straw around the base to stop soil spores from splashing onto leaves."
+          ],
+          "hi": [
+            "संक्रमित निचली पत्तियों को साफ कैंची से काटकर खेत से दूर नष्ट करें; इन्हें खाद के गड्ढे में न डालें।",
+            "शाम के समय हर 7 दिन पर नीम का तेल (3 मिली प्रति लीटर पानी में हल्के साबुन की कुछ बूंदों के साथ) छिड़कें।",
+            "पौधे की जड़ के पास सूखी पुआल की मल्च बिछाएँ ताकि मिट्टी से फफूंद के बीजाणु पत्तियों पर न उछलें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "At first leaf spots, spray Mancozeb 75% WP (2 g per litre of water) or Chlorothalonil as per label directions.",
+            "If spots continue spreading upward, rotate to Azoxystrobin + Difenoconazole (1 ml per litre) once, respecting the pre-harvest interval."
+          ],
+          "hi": [
+            "शुरुआती धब्बे दिखते ही मैन्कोज़ेब 75% WP (2 ग्राम प्रति लीटर पानी) या क्लोरोथैलोनिल का छिड़काव लेबल के अनुसार करें।",
+            "यदि रोग ऊपर की पत्तियों तक बढ़ रहा हो, तो फसल तुड़ाई से सुरक्षित अंतराल का ध्यान रखते हुए एज़ॉक्सीस्ट्रोबिन + डिफेनोकोनाज़ोल (1 मिली प्रति लीटर) का एक छिड़काव बदलकर करें।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Rotate tomatoes out of solanaceous beds (potato, chili, brinjal) for at least 2–3 seasons.",
+          "Water directly at the soil line in the morning instead of overhead sprinkling.",
+          "Stake plants and remove bottom 15–20 cm of foliage once plants establish for airflow."
+        ],
+        "hi": [
+          "एक ही खेत में टमाटर, आलू, मिर्च या बैंगन लगातार न लगाएँ; कम से कम 2–3 मौसम का फसल चक्र अपनाएँ।",
+          "ऊपर से फव्वारे की बजाय सुबह के समय जड़ के पास सिंचाई करें।",
+          "पौधों को सहारा (स्टेकिंग) दें और हवा के बहाव के लिए नीचे की 15–20 सेमी पत्तियाँ हटा दें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Consult a local agriculture extension officer if dark sunken lesions encircle young main stems (collar rot) or more than half the canopy drops before fruit set.",
+        "hi": "यदि मुख्य तने के निचले हिस्से पर गहरे धँसे हुए घाव चारों ओर फैल जाएँ या फल लगने से पहले आधे से अधिक पत्ते झड़ जाएँ, तो तुरंत कृषि विज्ञान केंद्र या स्थानीय कृषि अधिकारी से सलाह लें।"
+      }
+    },
+    {
+      "id": "tomato-late-blight",
+      "name": {
+        "en": "Late Blight",
+        "hi": "पछेती झुलसा (लेट ब्लाइट)"
+      },
+      "scientificName": "Phytophthora infestans",
+      "category": "fungal",
+      "symptoms": {
+        "parts": ["leaves", "stem", "fruit"],
+        "appearances": ["spots", "wilting"],
+        "colors": ["black", "brown", "white_gray"],
+        "spreadSpeed": ["fast"],
+        "conditions": ["cool_damp", "humid_rainy"],
+        "keywords": {
+          "en": [
+            "water soaked",
+            "greasy",
+            "white fuzz",
+            "underside",
+            "overnight",
+            "rotting fruit",
+            "fog",
+            "rain"
+          ],
+          "hi": [
+            "पानी से भीगे",
+            "सफेद फफूंद",
+            "तेजी से",
+            "कोहरा",
+            "ठंडा मौसम",
+            "काला पड़ना",
+            "सड़न"
+          ]
+        }
+      },
+      "overview": {
+        "en": "An aggressive water-mold disease (Phytophthora infestans) that spreads rapidly in cool, damp, foggy, or rainy weather. It creates irregular, water-soaked dark green-to-black patches on leaves and stems—often with a pale white ring on the leaf underside in the morning—and firm dark brown blotches on green fruit.",
+        "hi": "फाइटोफ्थोरा इन्फेस्टैंस नामक जल-फफूंद से होने वाला यह रोग ठंडे, नम, कोहरे या बारिश के मौसम में बेहद तेजी से फैलता है। पत्तियों और तनों पर पानी से भीगे गहरे हरे-काले धब्बे बनते हैं, जिनके नीचे सुबह हल्की सफेद रुई जैसी परत दिखती है, और हरे फलों पर सख्त भूरे-काले दाग पड़ जाते हैं।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Immediately remove and bury or burn heavily blighted plants—do not leave infected vines near healthy rows.",
+            "Apply fixed copper fungicide (copper hydroxide or copper oxychloride at 2.5 g per litre) thoroughly to upper and lower leaf surfaces before rain.",
+            "Avoid all evening irrigation and open up plant spacing where foliage is crowded."
+          ],
+          "hi": [
+            "अत्यधिक संक्रमित पौधों को तुरंत उखाड़कर जमीन में दबा दें या जला दें; इन्हें स्वस्थ कतारों के पास न छोड़ें।",
+            "बारिश से पहले पत्तियों के ऊपरी और निचले हिस्सों पर कॉपर हाइड्रॉक्साइड या कॉपर ऑक्सीक्लोराइड (2.5 ग्राम प्रति लीटर) का अच्छी तरह छिड़काव करें।",
+            "शाम के समय सिंचाई बिल्कुल बंद करें और घनी पत्तियों में हवा आने के लिए छँटाई करें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "Spray a systemic + contact mixture such as Cymoxanil + Mancozeb (2.5 g per litre) or Metalaxyl-M + Mancozeb at the first sign of lesions.",
+            "Repeat every 5–7 days during cool wet weather, rotating active ingredients to prevent resistance."
+          ],
+          "hi": [
+            "लक्षण दिखते ही सायमोक्सैनिल + मैन्कोज़ेब (2.5 ग्राम प्रति लीटर) या मेटालैक्सिल-एम + मैन्कोज़ेब का छिड़काव करें।",
+            "ठंडे और गीले मौसम में हर 5–7 दिन पर दवा बदल-बदल कर छिड़काव दोहराएँ।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Choose tolerant or resistant tomato varieties suited to your region.",
+          "Never plant tomatoes right next to potatoes, as both share the exact same pathogen.",
+          "Inspect fields every morning after fog or prolonged rain."
+        ],
+        "hi": [
+          "अपने क्षेत्र के लिए उपयुक्त रोग-सहिष्णु या प्रतिरोधी टमाटर किस्में चुनें।",
+          "टमाटर को आलू की फसल के बिल्कुल पास न लगाएँ, क्योंकि दोनों में यही रोग एक-दूसरे में फैलता है।",
+          "कोहरे या लगातार बारिश के बाद हर सुबह खेत की निगरानी करें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Act the same day—late blight can collapse a field within a week. Contact your nearest Krishi Vigyan Kendra (KVK) or agronomist immediately if dark stem streaks appear across multiple rows.",
+        "hi": "यह रोग एक सप्ताह में पूरी फसल नष्ट कर सकता है। यदि कई कतारों में तने पर काली धारियाँ दिखने लगें, तो उसी दिन नजदीकी कृषि विज्ञान केंद्र (KVK) से संपर्क करें।"
+      }
+    },
+    {
+      "id": "tomato-leaf-curl",
+      "name": {
+        "en": "Tomato Leaf Curl Virus",
+        "hi": "टमाटर पत्ती मोड़ वायरस"
+      },
+      "scientificName": "Tomato leaf curl virus (Begomovirus)",
+      "category": "viral",
+      "symptoms": {
+        "parts": ["leaves", "stem"],
+        "appearances": ["curling", "yellowing"],
+        "colors": ["yellow", "green_mottled"],
+        "spreadSpeed": ["moderate", "slow"],
+        "conditions": ["hot_dry", "normal"],
+        "keywords": {
+          "en": [
+            "cupping",
+            "curled up",
+            "stunted",
+            "dwarf",
+            "whitefly",
+            "white flies",
+            "crinkled",
+            "small leaves",
+            "no fruit"
+          ],
+          "hi": [
+            "मुड़ी पत्तियां",
+            "सफेद मक्खी",
+            "बौना पौधा",
+            "सिकुड़ी पत्तियां",
+            "कप जैसी",
+            "फल नहीं लगना"
+          ]
+        }
+      },
+      "overview": {
+        "en": "A viral disease transmitted by tiny whiteflies (Bemisia tabaci), especially common in warm, dry weather. New leaves curl upward or inward into tight cups, turn pale yellow along the margins, and feel stiff and leathery while the whole plant becomes stunted.",
+        "hi": "यह सफेद मक्खी (बेमिसिया टैबेसी) द्वारा फैलने वाला वायरस जनित रोग है, जो विशेष रूप से गर्म और शुष्क मौसम में अधिक होता है। नई पत्तियाँ ऊपर या अंदर की ओर कटोरी की तरह मुड़ जाती हैं, किनारों से पीली पड़ती हैं, कड़क हो जाती हैं और पौधा बौना रह जाता है।"
+      },
+      "treatments": {
+        "organic": {
+          "en": [
+            "Uproot and bag severely infected young plants immediately so whiteflies cannot carry the virus to neighbors.",
+            "Hang yellow sticky traps (10–15 per acre) just above canopy height to monitor and trap adult whiteflies.",
+            "Spray neem oil (3–5 ml per litre) or Beauveria bassiana targeting the underside of leaves where whiteflies rest."
+          ],
+          "hi": [
+            "शुरुआती अवस्था में अत्यधिक ग्रस्त पौधों को तुरंत उखाड़कर थैले में भरकर नष्ट करें ताकि सफेद मक्खी वायरस न फैलाए।",
+            "सफेद मक्खियों को पकड़ने के लिए फसल की ऊँचाई के ठीक ऊपर पीले चिपचिपे जाल (10–15 प्रति एकड़) लगाएँ।",
+            "पत्तियों की निचली सतह पर नीम का तेल (3–5 मिली प्रति लीटर) या ब्यूवेरिया बेसियाना का छिड़काव करें।"
+          ]
+        },
+        "chemical": {
+          "en": [
+            "There is no chemical cure for the virus itself—control focuses strictly on stopping whitefly vectors.",
+            "If whitefly counts are high, apply Imidacloprid 17.8% SL (0.5 ml per litre) or Thiamethoxam 25% WG (0.4 g per litre), avoiding sprays during peak bee foraging hours."
+          ],
+          "hi": [
+            "वायरस के लिए कोई रासायनिक दवा नहीं है; नियंत्रण केवल सफेद मक्खी को रोकने के लिए किया जाता है।",
+            "सफेद मक्खी अधिक होने पर इमिडाक्लोप्रिड 17.8% SL (0.5 मिली प्रति लीटर) या थायामेथोक्साम 25% WG (0.4 ग्राम प्रति लीटर) का छिड़काव शाम को करें जब मधुमक्खियाँ न हों।"
+          ]
+        }
+      },
+      "prevention": {
+        "en": [
+          "Raise seedlings under fine 40-mesh insect-proof net houses for the first 3–4 weeks.",
+          "Plant 2–3 border rows of maize or sorghum around the tomato plot to act as a barrier against incoming whiteflies.",
+          "Clear nearby host weeds like wild brinjal, datura, and congress grass around field bunds."
+        ],
+        "hi": [
+          "नर्सरी के शुरुआती 3–4 सप्ताह पौध को 40-मेश कीट-रोधी जाली (इंसेक्ट नेट) के अंदर तैयार करें।",
+          "खेत के चारों ओर मक्का या ज्वार की 2–3 सीमा कतारें लगाएँ जो सफेद मक्खी को रोकने का काम करती हैं।",
+          "मेड़ों के आसपास उगने वाले खरपतवार जैसे गाजर घास, धतूरा और जंगली बैंगन साफ रखें।"
+        ]
+      },
+      "seekExpertHelp": {
+        "en": "Check with a local seed dealer or extension officer about tolerant F1 hybrids if leaf curl repeatedly affects more than 25% of your crop each season.",
+        "hi": "यदि हर मौसम में 25% से अधिक पौधे पत्ती मोड़ वायरस से प्रभावित हो रहे हैं, तो कृषि विशेषज्ञ से वायरस-सहिष्णु संकर (F1) किस्मों की जानकारी लें।"
+      }
+    }
+  ]
+}
