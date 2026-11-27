@@ -1,0 +1,149 @@
+{
+  "plant": {
+    "id": "potato",
+    "name": { "en": "Potato", "hi": "आलू" },
+    "scientificName": "Solanum tuberosum",
+    "family": { "en": "Nightshade family", "hi": "सोलेनेसी परिवार" },
+    "intro": {
+      "en": "Potato problems show above ground quickly, but the tubers below tell you what really happened.",
+      "hi": "आलू की समस्याएँ ज़मीन के ऊपर जल्दी दिखती हैं, लेकिन नीचे के कंद बताते हैं कि असल में क्या हुआ।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "potato-late-blight",
+      "name": { "en": "Late blight", "hi": "लेट ब्लाइट (पछेती झुलसा)" },
+      "pathogen": { "en": "Water mould · Phytophthora infestans", "hi": "जल-फफूंद · फ़ाइटोफ्थोरा इन्फेस्टैन्स" },
+      "type": "oomycete",
+      "severity": "serious",
+      "summary": {
+        "en": "The disease behind historic potato famines. Leaves and stems get dark, watery patches, white fuzz appears underneath in humid weather, and tubers rot.",
+        "hi": "इतिहास में आलू के अकाल का कारण रहा रोग। पत्तियों और तनों पर गहरे, पानी जैसे धब्बे बनते हैं, उमस में नीचे सफ़ेद फफूंद दिखती है और कंद सड़ जाते हैं।"
+      },
+      "causes": {
+        "en": "Spores blow in from neighbouring fields and survive in piles of dumped potatoes. Cool, wet nights and warm days suit it best. Tubers get infected when spores wash down into the soil.",
+        "hi": "बीजाणु पड़ोसी खेतों से हवा में आते हैं और छोड़े गए कंदों में बने रहते हैं। ठंडी-नम रातें और गर्म दिन इसके लिए आदर्श हैं। बीजाणु मिट्टी में धुलकर कंदों को संक्रमित करते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem", "roots"],
+        "appearance": ["spots", "wilting"],
+        "colours": ["brown", "black", "white", "grey"],
+        "spread": "fast",
+        "weather": ["cool-wet"],
+        "watering": ["overhead", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Cut and destroy infected tops, then wait about two weeks before lifting tubers so spores do not reach them.", "hi": "संक्रमित ऊपरी हिस्से काटकर नष्ट करें, फिर कंद निकालने से लगभग दो हफ़्ते रुकें ताकि बीजाणु उन तक न पहुँचें।" },
+          { "en": "Burn or bag the infected tops and leaves. Never leave them beside the field.", "hi": "संक्रमित पत्तियाँ-तने जलाएँ या थैले में बंद करें। उन्हें कभी खेत के पास न छोड़ें।" },
+          { "en": "Spray a copper-based fungicide on the healthy rows to shield them.", "hi": "स्वस्थ कतारों पर बचाव के लिए ताँबा-आधारित फफूंदनाशक छिड़कें।" },
+          { "en": "Lift and sell mature tubers early rather than leaving them in wet soil.", "hi": "पके कंद जल्दी निकालकर बेचें, उन्हें गीली मिट्टी में न छोड़ें।" }
+        ],
+        "chemical": [
+          { "en": "Spray cymoxanil + mancozeb or metalaxyl + mancozeb before forecast rain.", "hi": "बारिश के पूर्वानुमान से पहले साइमोक्सानिल + मैंकोज़ेब या मेटालैक्सिल + मैंकोज़ेब छिड़कें।" },
+          { "en": "Swap between different products so the disease does not get used to one.", "hi": "प्रतिरोध रोकने के लिए छिड़कावों के बीच सक्रिय तत्व बदलें।" },
+          { "en": "Do not spray after the crop has completely collapsed — it will not recover.", "hi": "फ़सल पूरी तरह बिगड़ने के बाद छिड़काव न करें — वह ठीक नहीं होगी।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Plant certified, disease-free seed potatoes.", "hi": "प्रमाणित, रोग-मुक्त बीज आलू लगाएँ।" },
+        { "en": "Rotate with cereals or pulses for at least two years.", "hi": "कम से कम दो साल तक अनाज या दलहन के साथ फसल चक्र अपनाएँ।" },
+        { "en": "Destroy dumped potatoes and any potato plants that come up on their own near the field.", "hi": "खेत के पास पड़े बेकार आलू और स्वयं उगे पौधे नष्ट करें।" },
+        { "en": "Water in the morning and try not to wet the leaves.", "hi": "सुबह सिंचाई करें और पत्तियों को गीला करने से बचें।" }
+      ],
+      "expertHelp": {
+        "en": "Contact extension staff as soon as you see spots on about one plant in twenty. Late blight moves field-wide in days.",
+        "hi": "जैसे ही बीस में से एक पौधे पर धब्बे दिखें, विस्तार अधिकारी से संपर्क करें। लेट ब्लाइट कुछ दिनों में पूरे खेत में फैल जाता है।"
+      }
+    },
+    {
+      "id": "potato-early-blight",
+      "name": { "en": "Early blight", "hi": "अर्ली ब्लाइट (अगेती झुलसा)" },
+      "pathogen": { "en": "Fungus · Alternaria solani", "hi": "कवक · अल्टरनेरिया सोलानी" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "Brown spots with faint rings appear on older leaves first. Plants lose leaf area and the crop matures with smaller tubers.",
+        "hi": "पहले पुरानी पत्तियों पर हल्के छल्लों वाले भूरे धब्बे दिखते हैं। पौधे की पत्ती कम हो जाती है और फ़सल छोटे कंदों के साथ पकती है।"
+      },
+      "causes": {
+        "en": "The fungus lives in soil and crop residue. Warm, humid weather, alternate wet and dry spells, and plants under nutrient stress bring it on.",
+        "hi": "यह कवक मिट्टी और फ़सल अवशेष में रहता है। गर्म-उमस भरा मौसम, गीले-सूखे का बदलाव और पोषण की कमी इसे बढ़ाते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem"],
+        "appearance": ["spots", "yellowing"],
+        "colours": ["brown", "black", "yellow"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["overhead", "irregular"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Remove badly spotted lower leaves and keep them out of the compost.", "hi": "बुरी तरह धब्बेदार नीचे की पत्तियाँ हटाएँ और कंपोस्ट से दूर रखें।" },
+          { "en": "Mulch and water at the base to keep soil off the leaves.", "hi": "मल्च बिछाएँ और जड़ के पास पानी दें ताकि मिट्टी पत्तियों पर न आए।" },
+          { "en": "Spray neem or copper every 7–10 days during humid weather.", "hi": "उमस भरे मौसम में हर 7–10 दिन में नीम या ताँबे का छिड़काव करें।" },
+          { "en": "Keep nitrogen balanced — too little makes plants weak, too much makes soft growth.", "hi": "नाइट्रोजन संतुलित रखें — बहुत कम से पौधा कमज़ोर, बहुत ज़्यादा से नरम बढ़त होती है।" }
+        ],
+        "chemical": [
+          { "en": "Spray mancozeb or azoxystrobin at the first spots, following the label.", "hi": "पहले धब्बों पर लेबल के अनुसार मैंकोज़ेब या एज़ोक्सीस्ट्रोबिन छिड़कें।" },
+          { "en": "Repeat at the label interval if humid weather continues.", "hi": "उमस भरा मौसम रहने पर लेबल के अंतराल पर दोहराएँ।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Use certified seed and rotate with crops other than potatoes and tomatoes for two to three years.", "hi": "प्रमाणित बीज लें और दो-तीन साल तक गैर-सोलेनेसी फ़सलों के साथ चक्र अपनाएँ।" },
+        { "en": "Destroy old vines after harvest.", "hi": "कटाई के बाद पुरानी बेलें नष्ट करें।" },
+        { "en": "Space rows so leaves dry quickly.", "hi": "कतारों में दूरी रखें ताकि पत्तियाँ जल्दी सूखें।" }
+      ],
+      "expertHelp": {
+        "en": "Ask for advice if spots reach the upper leaves before flowering — the crop may need a regular spray schedule.",
+        "hi": "अगर फूल आने से पहले धब्बे ऊपरी पत्तियों तक पहुँचें तो सलाह लें — फ़सल को बचाव-छिड़काव कार्यक्रम चाहिए हो सकता है।"
+      }
+    },
+    {
+      "id": "potato-common-scab",
+      "name": { "en": "Common scab", "hi": "आम पपड़ी रोग" },
+      "pathogen": { "en": "Bacterium · Streptomyces scabies", "hi": "जीवाणु · स्ट्रेप्टोमाइसीज़ स्केबीज़" },
+      "type": "bacterial",
+      "severity": "mild",
+      "summary": {
+        "en": "Rough, corky brown patches on the skin of tubers. It looks alarming but the potato inside is usually still edible.",
+        "hi": "कंदों की त्वचा पर खुरदरे, कॉर्क जैसे भूरे धब्बे। दिखने में डरावना लगता है, लेकिन अंदर का आलू आमतौर पर खाने योग्य रहता है।"
+      },
+      "causes": {
+        "en": "A soil bacterium that builds up in dry, alkaline soil, especially after lime or fresh manure. It enters young tubers through their pores while they are forming.",
+        "hi": "यह मिट्टी का जीवाणु सूखी, क्षारीय मिट्टी में बढ़ता है, खासकर चूना या ताज़ी खाद के बाद। यह बनते हुए नए कंदों में उनके छिद्रों से प्रवेश करता है।"
+      },
+      "symptoms": {
+        "locations": ["roots"],
+        "appearance": ["spots"],
+        "colours": ["brown"],
+        "spread": "slow",
+        "weather": ["hot-dry"],
+        "watering": ["irregular"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Keep soil evenly moist while tubers are forming; dry spells make scab worse.", "hi": "कंद बनने के समय मिट्टी समान रूप से नम रखें; सूखे दौर से पपड़ी बढ़ती है।" },
+          { "en": "Add compost or pine litter to nudge soil pH slightly down over time.", "hi": "समय के साथ मिट्टी का पीएच थोड़ा कम करने के लिए कंपोस्ट या चीड़ की पत्तियाँ मिलाएँ।" },
+          { "en": "Grow a scab-resistant variety next season.", "hi": "अगली बार पपड़ी-प्रतिरोधी किस्म लगाएँ।" },
+          { "en": "Rotate with cereals or grasses for three years or more.", "hi": "तीन साल या ज़्यादा तक अनाज या घास वाली फ़सलों के साथ चक्र अपनाएँ।" }
+        ],
+        "chemical": [
+          { "en": "Treat seed potatoes with a fludioxonil dressing made for seed; it only helps partly.", "hi": "बीज कंदों को लेबल वाले फ्लुडियोक्सोनिल ड्रेसिंग से उपचारित करें; यह केवल आंशिक नियंत्रण देता है।" },
+          { "en": "No spray really works on scab, and treating the soil with chemicals is rarely worth the money on a small farm.", "hi": "पपड़ी के लिए कोई भरोसेमंद छिड़काव नहीं है। छोटे खेतों में मिट्टी का फ्यूमिगेशन आमतौर पर लागत के लायक नहीं होता।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Avoid lime and fresh manure in the season before potatoes.", "hi": "आलू से पहले के सीज़न में चूना और ताज़ी खाद न डालें।" },
+        { "en": "Aim for a soil pH around 5.0–5.5 for potatoes.", "hi": "आलू के लिए मिट्टी का पीएच लगभग 5.0–5.5 रखें।" },
+        { "en": "Use certified seed potatoes.", "hi": "प्रमाणित बीज आलू का उपयोग करें।" },
+        { "en": "Keep watering while the tubers are swelling, instead of letting the soil dry and crack.", "hi": "कंद बढ़ने के समय सिंचाई करें, मिट्टी को दरकने तक सूखने न दें।" }
+      ],
+      "expertHelp": {
+        "en": "Get a soil pH test if scab returns every year — the fix is usually in the soil, not the plant.",
+        "hi": "अगर हर साल पपड़ी आती है तो मिट्टी का पीएच टेस्ट कराएँ — उपाय आमतौर पर मिट्टी में है, पौधे में नहीं।"
+      }
+    }
+  ]
+}

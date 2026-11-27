@@ -1,0 +1,149 @@
+{
+  "plant": {
+    "id": "wheat",
+    "name": { "en": "Wheat", "hi": "गेहूँ" },
+    "scientificName": "Triticum aestivum",
+    "family": { "en": "Grass family", "hi": "घास परिवार" },
+    "intro": {
+      "en": "Wheat disease usually shows on leaves first, then moves to the stem or the grain head. Timing matters more than the spray.",
+      "hi": "गेहूँ में रोग पहले पत्तियों पर दिखता है, फिर तने या बाली पर जाता है। यहाँ समय का ध्यान छिड़काव से ज़्यादा ज़रूरी है।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "wheat-stem-rust",
+      "name": { "en": "Stem rust", "hi": "तना रतुआ" },
+      "pathogen": { "en": "Fungus · Puccinia graminis", "hi": "कवक · पक्सीनिया ग्रामिनिस" },
+      "type": "fungal",
+      "severity": "serious",
+      "summary": {
+        "en": "Rust pustules burst through the stem and leaves as powdery orange-brown streaks. The plant loses water and food, and grain fills poorly.",
+        "hi": "रतुआ के फफोले तने और पत्तियों को फाड़कर नारंगी-भूरे पाउडर जैसे धब्बों में निकलते हैं। पौधा पानी और भोजन खोता है, और दाना ठीक से नहीं भरता।"
+      },
+      "causes": {
+        "en": "Spores blow in from other wheat fields on the wind. Warm, humid weather and late-sown crops let rust build up fast. It can travel across a district in days.",
+        "hi": "बीजाणु दूसरे गेहूँ के खेतों से हवा में आते हैं। गर्म-उमस भरा मौसम और देर से बोई फ़सल रतुआ को तेज़ी से बढ़ाती है। यह कुछ दिनों में पूरे इलाके में फैल सकता है।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem"],
+        "appearance": ["spots", "powder"],
+        "colours": ["orange", "brown"],
+        "spread": "fast",
+        "weather": ["warm-humid"],
+        "watering": ["rain-fed", "overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Remove volunteer wheat and grasses around the field that carry rust between seasons.", "hi": "खेत के आसपास स्वयं उगे गेहूँ और घास हटाएँ, जो सीज़नों के बीच रतुआ रखते हैं।" },
+          { "en": "Spray a sulphur-based fungicide at the first pustules, covering both leaf surfaces.", "hi": "पहले फफोलों पर गंधक-आधारित फफूंदनाशक छिड़कें, पत्तियों के दोनों तरफ़।" },
+          { "en": "Avoid excess nitrogen, which produces soft, rust-prone growth.", "hi": "ज़्यादा नाइट्रोजन से बचें, जो नरम और रतुआ-प्रवण बढ़त बनाता है।" },
+          { "en": "Keep the crop well spaced so dew dries early.", "hi": "फ़सल में पर्याप्त दूरी रखें ताकि ओस जल्दी सूखे।" }
+        ],
+        "chemical": [
+          { "en": "Spray propiconazole at the first pustules, following the label dose.", "hi": "पहले फफोलों पर लेबल मात्रा में प्रोपिकोनाज़ोल छिड़कें।" },
+          { "en": "Repeat once after about 15 days if new pustules keep appearing.", "hi": "नए फफोले दिखते रहें तो लगभग 15 दिन बाद एक बार दोहराएँ।" },
+          { "en": "Wait the number of days printed on the label before harvesting.", "hi": "लेबल पर लिखा कटाई-पूर्व अंतराल पालन करें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Sow a rust-resistant variety recommended for your district.", "hi": "अपने ज़िले के लिए सुझाई गई रतुआ-प्रतिरोधी किस्म बोएँ।" },
+        { "en": "Sow on time; late wheat often meets rust at a vulnerable stage.", "hi": "समय पर बुवाई करें; देर की गेहूँ अक्सर संवेदनशील अवस्था में रतुआ से मिलती है।" },
+        { "en": "Destroy volunteer wheat in and around the field.", "hi": "खेत और आसपास का स्वयं उगा गेहूँ नष्ट करें।" }
+      ],
+      "expertHelp": {
+        "en": "Report early rust to your extension office — district-wide outbreaks start from a few plants.",
+        "hi": "शुरुआती रतुआ की सूचना विस्तार कार्यालय को दें — पूरे ज़िले का प्रकोप कुछ पौधों से शुरू होता है।"
+      }
+    },
+    {
+      "id": "wheat-powdery-mildew",
+      "name": { "en": "Powdery mildew", "hi": "सफ़ेद चूर्णिल आसिता" },
+      "pathogen": { "en": "Fungus · Blumeria graminis", "hi": "कवक · ब्लूमेरिया ग्रामिनिस" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "White, flour-like patches on leaves and stems. They block light and pull food from the plant, so tillering and grain fill suffer.",
+        "hi": "पत्तियों और तनों पर सफ़ेद, आटे जैसे धब्बे। ये प्रकाश रोकते हैं और पौधे का भोजन खींचते हैं, जिससे कल्ले और दाना कमज़ोर पड़ते हैं।"
+      },
+      "causes": {
+        "en": "Spores blow in and start growing in cool, humid weather — even without rain. Sowing too thick, shade and too much nitrogen keep the leaves damp, which suits it.",
+        "hi": "बीजाणु हवा से आकर ठंडे-नम मौसम में अंकुरित होते हैं — बिना बारिश के भी। घनी बुवाई, छाया और ज़्यादा नाइट्रोजन पत्ती-छतरी को अनुकूल बनाते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem"],
+        "appearance": ["powder", "yellowing"],
+        "colours": ["white", "grey", "yellow"],
+        "spread": "moderate",
+        "weather": ["cool-wet", "mild"],
+        "watering": ["overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Spray a 1:10 milk-and-water mix weekly in the early stages, in dry weather.", "hi": "शुरुआती अवस्था में सूखे मौसम में हर हफ़्ते 1:10 दूध-पानी का मिश्रण छिड़कें।" },
+          { "en": "Use potassium bicarbonate or sulphur sprays where available.", "hi": "जहाँ उपलब्ध हो, पोटैशियम बाइकार्बोनेट या गंधक का छिड़काव करें।" },
+          { "en": "Thin the crop and stop extra nitrogen so the leaves dry out.", "hi": "फ़सल पतली रखें और अतिरिक्त नाइट्रोजन रोकें ताकि पत्तियाँ सूखें।" },
+          { "en": "Cut and remove badly infected tillers.", "hi": "बुरी तरह संक्रमित कल्ले काटकर हटाएँ।" }
+        ],
+        "chemical": [
+          { "en": "Spray propiconazole or tebuconazole at the label dose when patches first appear.", "hi": "पहले धब्बों पर लेबल मात्रा में प्रोपिकोनाज़ोल या टेबुकोनाज़ोल छिड़कें।" },
+          { "en": "Cover the upper leaves where the fungicide does most good.", "hi": "ऊपरी पत्तियों को कवर करें, जहाँ दवा सबसे ज़्यादा काम करती है।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Grow a resistant variety where mildew is common.", "hi": "जहाँ यह रोग आम हो, प्रतिरोधी किस्म लगाएँ।" },
+        { "en": "Sow at the recommended seed rate, not thicker.", "hi": "सुझाई गई बीज दर पर बोएँ, उससे ज़्यादा घना नहीं।" },
+        { "en": "Balance nitrogen with potash and keep field edges open to wind.", "hi": "नाइट्रोजन को पोटाश के साथ संतुलित करें और खेत के किनारे हवा के लिए खुले रखें।" }
+      ],
+      "expertHelp": {
+        "en": "Ask for advice if white patches cover the upper leaves before grain filling.",
+        "hi": "अगर दाना भरने से पहले ऊपरी पत्तियों पर सफ़ेद धब्बे फैल जाएँ तो सलाह लें।"
+      }
+    },
+    {
+      "id": "wheat-fusarium-head-blight",
+      "name": { "en": "Fusarium head blight", "hi": "फ्यूजेरियम बाली झुलसा" },
+      "pathogen": { "en": "Fungus · Fusarium graminearum", "hi": "कवक · फ्यूजेरियम ग्रैमिनीरम" },
+      "type": "fungal",
+      "severity": "serious",
+      "summary": {
+        "en": "Part or all of the wheat head bleaches prematurely, and pinkish-orange fungus may grow on the glumes. Affected grain can carry mycotoxins.",
+        "hi": "गेहूँ की बाली का कुछ हिस्सा या पूरी बाली समय से पहले सफ़ेद पड़ जाती है, और भूसी पर गुलाबी-नारंगी फफूंद दिख सकती है। प्रभावित दाने में विषैले माइकोटॉक्सिन हो सकते हैं।"
+      },
+      "causes": {
+        "en": "Infection happens at flowering when rain or high humidity keeps the head wet for a day or more. Spores come from old maize or wheat residue left on the soil.",
+        "hi": "संक्रमण फूल आने के समय होता है, जब बारिश या तेज़ उमस बाली को एक दिन या ज़्यादा गीला रखती है। बीजाणु मिट्टी पर पड़े पुराने मक्का या गेहूँ के अवशेष से आते हैं।"
+      },
+      "symptoms": {
+        "locations": ["fruit", "stem"],
+        "appearance": ["spots", "wilting"],
+        "colours": ["white", "yellow", "orange"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["rain-fed", "overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Remove and destroy affected heads so they do not enter the grain store.", "hi": "प्रभावित बालियाँ हटाकर नष्ट करें ताकि वे अनाज भंडार में न जाएँ।" },
+          { "en": "Rotate away from wheat and maize for a season.", "hi": "एक सीज़न तक गेहूँ और मक्का से अलग फ़सल लें।" },
+          { "en": "Bury or remove maize stubble before sowing wheat.", "hi": "गेहूँ बोने से पहले मक्का के ठूंठ दबाएँ या हटाएँ।" },
+          { "en": "Avoid overhead irrigation while the crop is flowering.", "hi": "फूल आने के समय ऊपर से सिंचाई न करें।" }
+        ],
+        "chemical": [
+          { "en": "A triazole fungicide such as tebuconazole at early flowering gives partial control.", "hi": "फूल आने की शुरुआत में टेबुकोनाज़ोल जैसा ट्राइज़ोल फफूंदनाशक आंशिक नियंत्रण देता है।" },
+          { "en": "Spraying after flowering is too late for this disease.", "hi": "फूल आने के बाद छिड़काव इस रोग के लिए बहुत देर हो चुका होता है।" },
+          { "en": "Follow the label and do not use treated grain as seed.", "hi": "लेबल का पालन करें और उपचारित दाने को बीज के रूप में न इस्तेमाल करें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Rotate with pulses or oilseeds between wheat crops.", "hi": "गेहूँ की फ़सलों के बीच दलहन या तिलहन अपनाएँ।" },
+        { "en": "Manage residue — chop and incorporate, or remove it.", "hi": "अवशेष संभालें — काटकर मिलाएँ या हटा दें।" },
+        { "en": "Grow varieties with better head blight tolerance.", "hi": "बाली झुलसे को बेहतर सहने वाली किस्में लगाएँ।" },
+        { "en": "Time sowing so flowering falls in drier weather where possible.", "hi": "जहाँ संभव हो, बुवाई ऐसे समय करें कि फूल सूखे मौसम में आए।" }
+      ],
+      "expertHelp": {
+        "en": "If more than one head in ten is bleached, get the grain tested before selling or feeding it.",
+        "hi": "अगर दस में से एक से ज़्यादा बालियाँ सफ़ेद पड़ें, तो बेचने या खिलाने से पहले दाने की जाँच कराएँ।"
+      }
+    }
+  ]
+}

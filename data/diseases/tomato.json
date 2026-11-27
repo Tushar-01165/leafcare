@@ -1,0 +1,148 @@
+{
+  "plant": {
+    "id": "tomato",
+    "name": { "en": "Tomato", "hi": "टमाटर" },
+    "scientificName": "Solanum lycopersicum",
+    "family": { "en": "Nightshade family", "hi": "सोलेनेसी परिवार" },
+    "intro": {
+      "en": "Tomato leaves and fruit show disease early — most problems start on the lower leaves and move upward.",
+      "hi": "टमाटर की पत्तियाँ और फल बीमारी जल्दी दिखा देते हैं — ज़्यादातर समस्याएँ नीचे की पत्तियों से शुरू होकर ऊपर बढ़ती हैं।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "tomato-early-blight",
+      "name": { "en": "Early blight", "hi": "अर्ली ब्लाइट (अगेती झुलसा)" },
+      "pathogen": { "en": "Fungus · Alternaria solani", "hi": "कवक · अल्टरनेरिया सोलानी" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "A common fungal leaf disease that usually starts on the oldest leaves near the ground and works its way up the plant. Spots grow into rings, like a target.",
+        "hi": "एक आम फफूंद रोग जो आमतौर पर ज़मीन के पास की सबसे पुरानी पत्तियों से शुरू होकर पौधे पर ऊपर बढ़ता है। धब्बे छल्लों में बढ़ते हैं, जैसे निशाने पर बने घेरे।"
+      },
+      "causes": {
+        "en": "The fungus survives in soil and on old vines. Long warm, humid spells and watering that wets the leaves let spores splash onto the lower plant. Weak or hungry plants catch it first.",
+        "hi": "यह कवक मिट्टी और पुरानी बेलों पर ज़िंदा रहता है। लंबे समय तक गर्म-उमस भरा मौसम और पत्तियों को गीला करने वाली सिंचाई से बीजाणु नीचे के हिस्से पर छपक जाते हैं। कमज़ोर या कम पोषण वाले पौधे पहले पकड़ में आते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem"],
+        "appearance": ["spots", "yellowing"],
+        "colours": ["brown", "black", "yellow"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["overhead", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Pick off and bin the worst affected lower leaves. Do not compost them.", "hi": "सबसे खराब प्रभावित नीचे की पत्तियाँ तोड़कर कूड़े में डालें। उन्हें कंपोस्ट न करें।" },
+          { "en": "Mulch around the base with dry straw so soil cannot splash onto leaves.", "hi": "पौधे के आधार पर सूखी पुआल की मल्च बिछाएँ ताकि मिट्टी पत्तियों पर न छपके।" },
+          { "en": "Spray neem oil or a copper-based fungicide every 7–10 days while the weather stays humid.", "hi": "मौसम उमस भरा रहने तक हर 7–10 दिन में नीम तेल या ताँबा-आधारित फफूंदनाशक का छिड़काव करें।" },
+          { "en": "Water at the base in the morning so leaves are dry before evening.", "hi": "सुबह जड़ के पास पानी दें ताकि शाम से पहले पत्तियाँ सूख जाएँ।" }
+        ],
+        "chemical": [
+          { "en": "Spray mancozeb or azoxystrobin, using the dose printed on the label.", "hi": "लेबल पर लिखी मात्रा में मैंकोज़ेब या एज़ोक्सीस्ट्रोबिन का छिड़काव करें।" },
+          { "en": "Cover both sides of the leaves and spray in calm weather, early or late in the day.", "hi": "पत्तियों के दोनों तरफ़ छिड़कें और शांत मौसम में, सुबह या शाम को छिड़काव करें।" },
+          { "en": "Wait the number of days the label says before you pick fruit.", "hi": "फल तोड़ने से पहले लेबल पर लिखा प्रतीक्षा-काल ज़रूर पूरा करें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Do not grow tomatoes, potatoes, chillies or brinjal on the same bed for at least two years.", "hi": "कम से कम दो साल तक टमाटर को सोलेनेसी परिवार से बाहर की फ़सल के साथ बदलकर लगाएँ।" },
+        { "en": "Stake plants and give them room so air moves between the leaves.", "hi": "पौधों को सहारा दें और ऐसी दूरी रखें कि पत्तियों के बीच हवा चले।" },
+        { "en": "Clear and burn or bury old vines at the end of the season.", "hi": "सीज़न के अंत में पुरानी बेलें हटाकर जला दें या गहरे दबा दें।" }
+      ],
+      "expertHelp": {
+        "en": "Ask your extension officer if spots keep appearing on new leaves after two weeks of treatment, or if more than a third of the leaf area is damaged.",
+        "hi": "अगर दो हफ़्ते के इलाज के बाद भी नई पत्तियों पर धब्बे आते रहें, या एक-तिहाई से ज़्यादा पत्ती खराब हो जाए, तो कृषि विस्तार अधिकारी से सलाह लें।"
+      }
+    },
+    {
+      "id": "tomato-late-blight",
+      "name": { "en": "Late blight", "hi": "लेट ब्लाइट (पछेती झुलसा)" },
+      "pathogen": { "en": "Water mould · Phytophthora infestans", "hi": "जल-फफूंद · फ़ाइटोफ्थोरा इन्फेस्टैन्स" },
+      "type": "oomycete",
+      "severity": "serious",
+      "summary": {
+        "en": "A fast-moving water mould that can destroy a tomato patch within a week. Leaves get dark, greasy patches and the whole plant can collapse.",
+        "hi": "एक तेज़ी से फैलने वाला रोग जो टमाटर की पूरी क्यारी को एक हफ़्ते में बर्बाद कर सकता है। पत्तियों पर गहरे, चिकने धब्बे बनते हैं और पूरा पौधा गिर सकता है।"
+      },
+      "causes": {
+        "en": "Spores travel on wind and rain from infected plants. Cool nights, warm days, fog and long leaf wetness are ideal for it. It spreads from plant to plant within days.",
+        "hi": "बीजाणु संक्रमित पौधों से हवा और बारिश के साथ आते हैं। ठंडी रातें, गर्म दिन, कोहरा और पत्तियों का देर तक गीला रहना इसके लिए आदर्श है। यह कुछ ही दिनों में पौधे-दर-पौधे फैलता है।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem", "fruit"],
+        "appearance": ["spots", "wilting"],
+        "colours": ["black", "brown", "white", "grey"],
+        "spread": "fast",
+        "weather": ["cool-wet"],
+        "watering": ["overhead", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Dig out and bag badly infected plants immediately. Do not compost or leave them at the field edge.", "hi": "गंभीर रूप से संक्रमित पौधे तुरंत उखाड़कर थैले में बंद करें। उन्हें कंपोस्ट न करें और खेत के किनारे न छोड़ें।" },
+          { "en": "Spray a copper-based fungicide on the plants still healthy, to shield them.", "hi": "बचे हुए पौधों पर बचाव के लिए ताँबा-आधारित फफूंदनाशक छिड़कें।" },
+          { "en": "Pick fruit that is already mature; it will ripen indoors and is less likely to rot.", "hi": "जो फल पक चुके हैं उन्हें तोड़ लें; वे अंदर पक जाएँगे और सड़ने का खतरा कम रहेगा।" },
+          { "en": "Stay out of the crop while it is wet so you do not carry spores to healthy plants.", "hi": "फ़सल गीली रहने पर उसमें न जाएँ, ताकि बीजाणु स्वस्थ पौधों तक न पहुँचें।" }
+        ],
+        "chemical": [
+          { "en": "Use a metalaxyl + mancozeb or cymoxanil product preventively on nearby healthy plants.", "hi": "पास के स्वस्थ पौधों पर बचाव के तौर पर मेटालैक्सिल + मैंकोज़ेब या साइमोक्सानिल का प्रयोग करें।" },
+          { "en": "Swap between different products so the disease does not get used to one.", "hi": "सक्रिय तत्व बदल-बदल कर इस्तेमाल करें ताकि रोगजनक प्रतिरोधी न बने।" },
+          { "en": "Follow the label exactly; late blight needs spraying before rain, not after damage is done.", "hi": "लेबल का ठीक से पालन करें; लेट ब्लाइट में बारिश से पहले छिड़काव करें, नुकसान के बाद नहीं।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Use certified seed and transplants from a clean nursery.", "hi": "प्रमाणित बीज और साफ़ नर्सरी से पौध का उपयोग करें।" },
+        { "en": "Keep rows open to wind and avoid evening overhead watering.", "hi": "कतारों में हवा आने दें और शाम को ऊपर से सिंचाई न करें।" },
+        { "en": "Watch the forecast in cool, wet spells and spray protectively before rain.", "hi": "ठंडे-नम मौसम में पूर्वानुमान देखें और बारिश से पहले बचाव-छिड़काव करें।" }
+      ],
+      "expertHelp": {
+        "en": "Call your extension office the same day if dark, watery patches spread overnight. Late blight can take a field in under a week.",
+        "hi": "अगर रातों-रात गहरे, पानी जैसे धब्बे फैलें तो उसी दिन कृषि विस्तार कार्यालय से संपर्क करें। लेट ब्लाइट एक हफ़्ते से कम में पूरा खेत ले सकता है।"
+      }
+    },
+    {
+      "id": "tomato-septoria-leaf-spot",
+      "name": { "en": "Septoria leaf spot", "hi": "सेप्टोरिया पत्ती धब्बा" },
+      "pathogen": { "en": "Fungus · Septoria lycopersici", "hi": "कवक · सेप्टोरिया लाइकोपर्सिसी" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "A fungus that covers lower leaves with many small round spots, each with a pale grey centre and a dark edge. Leaves yellow and drop early.",
+        "hi": "यह कवक नीचे की पत्तियों पर बहुत से छोटे गोल धब्बे बनाता है, जिनका केंद्र हल्का धूसर और किनारा गहरा होता है। पत्तियाँ पीली होकर जल्दी गिरती हैं।"
+      },
+      "causes": {
+        "en": "Spores splash up from soil and plant debris during rain or overhead watering. Warm, wet spells and crowded plants make it worse.",
+        "hi": "बारिश या ऊपर से सिंचाई के समय बीजाणु मिट्टी और पौधों के अवशेष से ऊपर छपकते हैं। गर्म-नम मौसम और घने पौधे इसे बढ़ाते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves"],
+        "appearance": ["spots", "yellowing"],
+        "colours": ["grey", "brown", "black", "yellow"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["overhead", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Remove spotted leaves from the bottom of the plant and bin them.", "hi": "पौधे के नीचे से धब्बेदार पत्तियाँ हटाकर कूड़े में डालें।" },
+          { "en": "Mulch with clean straw to keep soil from splashing.", "hi": "साफ़ पुआल की मल्च बिछाएँ ताकि मिट्टी न छपके।" },
+          { "en": "Spray copper hydroxide or neem every 7–10 days, covering the underside of leaves.", "hi": "हर 7–10 दिन में कॉपर हाइड्रॉक्साइड या नीम का छिड़काव करें, पत्तियों के नीचे का हिस्सा भी कवर करें।" },
+          { "en": "Water only at the base.", "hi": "सिंचाई सिर्फ़ जड़ के पास करें।" }
+        ],
+        "chemical": [
+          { "en": "Apply mancozeb or chlorothalonil where registered, at the label dose.", "hi": "जहाँ अनुमति हो, लेबल मात्रा में मैंकोज़ेब या क्लोरोथालोनिल लगाएँ।" },
+          { "en": "Repeat according to the label while wet weather continues.", "hi": "नम मौसम रहने तक लेबल के अनुसार दोहराएँ।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Rotate away from tomatoes for at least two years.", "hi": "कम से कम दो साल तक टमाटर की फ़सल दोहराएँ नहीं।" },
+        { "en": "Clean stakes, cages and tools between seasons.", "hi": "सीज़न के बीच सहारे, जालियाँ और औज़ार साफ़ करें।" },
+        { "en": "Use drip irrigation so the leaves stay dry.", "hi": "टपक सिंचाई अपनाएँ ताकि पत्तियाँ सूखी रहें।" }
+      ],
+      "expertHelp": {
+        "en": "If new leaves are affected every day for a week despite treatment, get a lab or extension diagnosis before spraying more.",
+        "hi": "इलाज के बावजूद एक हफ़्ते तक हर दिन नई पत्तियाँ प्रभावित हों, तो और छिड़काव से पहले प्रयोगशाला या विस्तार अधिकारी से जाँच कराएँ।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "plant": {
+    "id": "maize",
+    "name": { "en": "Maize (corn)", "hi": "मक्का" },
+    "scientificName": "Zea mays",
+    "family": { "en": "Grass family", "hi": "घास परिवार" },
+    "intro": {
+      "en": "Maize leaves are big and easy to read. Long streaks usually mean blight; small raised bumps usually mean rust.",
+      "hi": "मक्का की पत्तियाँ बड़ी और पढ़ने में आसान हैं। लंबे धब्बे झुलसा बताते हैं; छोटे उभरे फफोले आमतौर पर रतुआ होते हैं।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "maize-northern-leaf-blight",
+      "name": { "en": "Northern corn leaf blight", "hi": "उत्तरी मक्का पत्ती झुलसा" },
+      "pathogen": { "en": "Fungus · Exserohilum turcicum", "hi": "कवक · एक्सेरोहिलम टर्सिकम" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "Long, cigar-shaped grey-green patches appear on the leaves. In wet weather they merge and the leaf dries from the tip inward.",
+        "hi": "पत्तियों पर लंबे, सिगार के आकार के धूसर-हरे धब्बे बनते हैं। नम मौसम में ये मिलकर पत्ती को सिरे से सुखा देते हैं।"
+      },
+      "causes": {
+        "en": "The fungus survives on maize residue and spreads by wind and rain splash. Cool, humid nights with heavy dew are ideal, especially in continuous maize.",
+        "hi": "यह कवक मक्का के अवशेष पर रहता है और हवा व बारिश की बौछार से फैलता है। भारी ओस वाली ठंडी-नम रातें आदर्श हैं, खासकर लगातार मक्का बोने पर।"
+      },
+      "symptoms": {
+        "locations": ["leaves"],
+        "appearance": ["spots", "yellowing"],
+        "colours": ["grey", "brown", "yellow"],
+        "spread": "moderate",
+        "weather": ["cool-wet", "warm-humid"],
+        "watering": ["rain-fed", "overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Remove the worst lower leaves so air can move through the crop.", "hi": "सबसे खराब नीचे की पत्तियाँ हटाएँ ताकि फ़सल में हवा चले।" },
+          { "en": "Spray neem oil early, before the spots cover much of the leaf.", "hi": "धब्बे ज़्यादा पत्ती न ढक लें, तब तक नीम तेल का छिड़काव करें।" },
+          { "en": "Rotate with a legume and bury maize residue after harvest.", "hi": "दलहन के साथ फसल चक्र अपनाएँ और कटाई के बाद मक्का अवशेष दबाएँ।" },
+          { "en": "Keep nitrogen moderate; lush growth stays wet longer.", "hi": "नाइट्रोजन संतुलित रखें; ज़्यादा बढ़त देर तक गीली रहती है।" }
+        ],
+        "chemical": [
+          { "en": "Spray mancozeb or azoxystrobin at the first spots, following the label.", "hi": "पहले धब्बों पर लेबल के अनुसार मैंकोज़ेब या एज़ोक्सीस्ट्रोबिन छिड़कें।" },
+          { "en": "Treat before the disease reaches the ear leaf.", "hi": "रोग के भुट्टे की पत्ती तक पहुँचने से पहले छिड़काव करें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Rotate maize with pulses for at least one season.", "hi": "कम से कम एक सीज़न तक मक्का को दलहन के साथ बदलें।" },
+        { "en": "Grow a resistant hybrid suited to your area.", "hi": "अपने क्षेत्र के लिए उपयुक्त प्रतिरोधी हाइब्रिड लगाएँ।" },
+        { "en": "Bury or remove crop residue after harvest.", "hi": "कटाई के बाद फ़सल अवशेष दबाएँ या हटाएँ।" },
+        { "en": "Avoid dense plant populations in humid areas.", "hi": "उमस भरे इलाकों में बहुत घनी बुवाई न करें।" }
+      ],
+      "expertHelp": {
+        "en": "Ask an agronomist if the spots reach the upper leaves before the tassel appears.",
+        "hi": "अगर नर-फूल आने से पहले धब्बे ऊपरी पत्तियों तक पहुँचें तो कृषि विशेषज्ञ से पूछें।"
+      }
+    },
+    {
+      "id": "maize-common-rust",
+      "name": { "en": "Common rust", "hi": "आम रतुआ" },
+      "pathogen": { "en": "Fungus · Puccinia sorghi", "hi": "कवक · पक्सीनिया सोरगी" },
+      "type": "fungal",
+      "severity": "mild",
+      "summary": {
+        "en": "Small, reddish-brown powdery pustules scattered on both sides of the leaves. Heavy early rust can slow growth, but later rust usually costs little.",
+        "hi": "पत्तियों के दोनों तरफ़ छोटे, लाल-भूरे पाउडर जैसे फफोले। शुरुआत में भारी रतुआ बढ़त धीमी कर सकता है, लेकिन बाद का रतुआ आमतौर पर कम नुकसान करता है।"
+      },
+      "causes": {
+        "en": "Spores arrive on the wind and need cool, moist weather with heavy dew to germinate. It does not overwinter in cold areas, so each season's outbreak blows in.",
+        "hi": "बीजाणु हवा से आते हैं और अंकुरण के लिए भारी ओस वाला ठंडा-नम मौसम चाहिए। ठंडे इलाकों में यह साल भर नहीं रहता, इसलिए हर सीज़न का प्रकोप बाहर से आता है।"
+      },
+      "symptoms": {
+        "locations": ["leaves"],
+        "appearance": ["spots", "powder"],
+        "colours": ["brown", "orange"],
+        "spread": "fast",
+        "weather": ["cool-wet"],
+        "watering": ["overhead", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Spray sulphur early if pustules appear before tasselling.", "hi": "नर-फूल आने से पहले फफोले दिखें तो गंधक का छिड़काव जल्दी करें।" },
+          { "en": "Water at the base and avoid late-evening overhead irrigation.", "hi": "जड़ के पास पानी दें और शाम को ऊपर से सिंचाई न करें।" },
+          { "en": "Keep the crop adequately nourished; stressed plants suffer more.", "hi": "फ़सल को पर्याप्त पोषण दें; कमज़ोर पौधों को ज़्यादा नुकसान होता है।" }
+        ],
+        "chemical": [
+          { "en": "Propiconazole at the first pustules gives control where rust starts early.", "hi": "जहाँ रतुआ जल्दी शुरू हो, पहले फफोलों पर प्रोपिकोनाज़ोल नियंत्रण देता है।" },
+          { "en": "Fungicide is rarely economic once the crop is past silking.", "hi": "भुट्टा बनने के बाद फफूंदनाशक आमतौर पर लागत के लायक नहीं रहता।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Grow a rust-resistant hybrid.", "hi": "रतुआ-प्रतिरोधी हाइब्रिड लगाएँ।" },
+        { "en": "Sow early so the crop matures before peak rust weather.", "hi": "जल्दी बुवाई करें ताकि फ़सल रतुआ के चरम मौसम से पहले पक जाए।" },
+        { "en": "Remove volunteer maize that carries spores between seasons.", "hi": "सीज़नों के बीच बीजाणु रखने वाला स्वयं उगा मक्का हटाएँ।" }
+      ],
+      "expertHelp": {
+        "en": "Seek advice if rust is heavy before tasselling — a spray may pay for itself then.",
+        "hi": "नर-फूल आने से पहले रतुआ भारी हो तो सलाह लें — तब छिड़काव फ़ायदेमंद हो सकता है।"
+      }
+    },
+    {
+      "id": "maize-gray-leaf-spot",
+      "name": { "en": "Grey leaf spot", "hi": "धूसर पत्ती धब्बा" },
+      "pathogen": { "en": "Fungus · Cercospora zeae-maydis", "hi": "कवक · सर्कोस्पोरा ज़ी-मेडिस" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "Rectangular grey-brown patches that run between the leaf veins, spreading upward from the lower leaves. A bad infection dries the leaves early.",
+        "hi": "पत्ती की नसों के बीच चलने वाले आयताकार धूसर-भूरे धब्बे, जो नीचे की पत्तियों से ऊपर फैलते हैं। गंभीर संक्रमण पत्तियों को जल्दी सुखा देता है।"
+      },
+      "causes": {
+        "en": "The fungus survives in maize residue and needs long humid periods to infect. Continuous maize and reduced tillage let it build up year after year.",
+        "hi": "यह कवक मक्का अवशेष में रहता है और संक्रमण के लिए लंबी उमस चाहता है। लगातार मक्का और कम जुताई इसे साल-दर-साल बढ़ाती है।"
+      },
+      "symptoms": {
+        "locations": ["leaves"],
+        "appearance": ["spots", "yellowing"],
+        "colours": ["grey", "brown"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["rain-fed", "overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Rotate with a legume to break the residue cycle.", "hi": "अवशेष चक्र तोड़ने के लिए दलहन के साथ फसल बदलें।" },
+          { "en": "Plough in or remove maize stubble after harvest.", "hi": "कटाई के बाद मक्का ठूंठ जोतकर दबाएँ या हटाएँ।" },
+          { "en": "Open up the rows so the leaves dry faster.", "hi": "कतारें खुली रखें ताकि पत्तियाँ जल्दी सूखें।" },
+          { "en": "Use a resistant hybrid where grey leaf spot is common.", "hi": "जहाँ यह रोग आम हो, प्रतिरोधी हाइब्रिड लगाएँ।" }
+        ],
+        "chemical": [
+          { "en": "Spray azoxystrobin or pyraclostrobin at the first spots.", "hi": "पहले धब्बों पर एज़ोक्सीस्ट्रोबिन या पाइराक्लोस्ट्रोबिन छिड़कें।" },
+          { "en": "Apply before the disease reaches the ear leaf for the best return.", "hi": "सबसे अच्छे परिणाम के लिए रोग के भुट्टे की पत्ती तक पहुँचने से पहले छिड़कें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Rotate out of maize for at least one season.", "hi": "कम से कम एक सीज़न मक्का न लगाएँ।" },
+        { "en": "Manage residue rather than leaving it on the surface.", "hi": "अवशेष सतह पर छोड़ने की जगह प्रबंधित करें।" },
+        { "en": "Avoid excessive plant density.", "hi": "बहुत घनी बुवाई से बचें।" }
+      ],
+      "expertHelp": {
+        "en": "If the spots reach the leaf next to the cob by the time the silk appears, ask whether a fungicide will pay for itself before you spend on it.",
+        "hi": "अगर भुट्टा बनते समय धब्बे भुट्टे की पत्ती तक पहुँचें, तो खर्च से पहले पूछें कि फफूंदनाशक फ़ायदेमंद होगा या नहीं।"
+      }
+    }
+  ]
+}

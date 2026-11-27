@@ -1,0 +1,150 @@
+{
+  "plant": {
+    "id": "rice",
+    "name": { "en": "Rice", "hi": "धान" },
+    "scientificName": "Oryza sativa",
+    "family": { "en": "Grass family", "hi": "घास परिवार" },
+    "intro": {
+      "en": "Rice tells you a lot through leaf colour and the shape of the spots. Water and nitrogen decide how fast most diseases move.",
+      "hi": "धान पत्ती के रंग और धब्बों के आकार से बहुत कुछ बताता है। पानी और नाइट्रोजन तय करते हैं कि ज़्यादातर रोग कितनी तेज़ी से बढ़ेंगे।"
+    }
+  },
+  "diseases": [
+    {
+      "id": "rice-blast",
+      "name": { "en": "Rice blast", "hi": "धान का झुलसा (ब्लास्ट)" },
+      "pathogen": { "en": "Fungus · Magnaporthe oryzae", "hi": "कवक · मैग्नापोर्थे ओराइज़ी" },
+      "type": "fungal",
+      "severity": "serious",
+      "summary": {
+        "en": "The most damaging fungal disease of rice. Leaves get diamond-shaped grey spots with brown edges; the neck of the panicle can darken and snap.",
+        "hi": "धान का सबसे नुकसानदेह फफूंद रोग। पत्तियों पर हीरे जैसे धूसर धब्बे भूरे किनारों के साथ बनते हैं; बाली की गर्दन काली पड़कर टूट सकती है।"
+      },
+      "causes": {
+        "en": "Spores spread in humid, cloudy weather with long dew. Too much nitrogen makes leaves soft and easy to infect, and planting too close keeps the leaves wet.",
+        "hi": "बीजाणु उमस भरे, बादल वाले मौसम और लंबी ओस में फैलते हैं। ज़्यादा नाइट्रोजन पत्तियों को नरम और संक्रमण के लिए आसान बनाता है, और घनी रोपाई पत्तियों को गीला रखती है।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "stem"],
+        "appearance": ["spots", "wilting"],
+        "colours": ["grey", "brown", "black"],
+        "spread": "fast",
+        "weather": ["warm-humid", "cool-wet"],
+        "watering": ["rain-fed", "overhead"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Drain the field for two to three days, then re-flood lightly — this slows spore spread.", "hi": "खेत का पानी दो-तीन दिन निकालें, फिर हल्का भरें — इससे बीजाणु फैलना धीमा होता है।" },
+          { "en": "Stop the next nitrogen top-dressing until symptoms settle.", "hi": "लक्षण कम होने तक नाइट्रोजन की अगली खुराक रोक दें।" },
+          { "en": "Spray Pseudomonas fluorescens bio-fungicide at first symptoms and again after 10 days.", "hi": "पहले लक्षण पर स्यूडोमोनास फ्लोरेसेंस जैव-फफूंदनाशक छिड़कें और 10 दिन बाद दोहराएँ।" },
+          { "en": "Apply rice-hull ash where available; silica strengthens stems against neck blast.", "hi": "जहाँ उपलब्ध हो, धान की भूसी की राख डालें; सिलिका तने को मजबूत कर बाली-झुलसे से बचाता है।" }
+        ],
+        "chemical": [
+          { "en": "Spray tricyclazole or isoprothiolane at the first spots on the leaves, following the label.", "hi": "पहले पत्ती-धब्बों पर लेबल के अनुसार ट्राइसाइक्लाज़ोल या आइसोप्रोथियोलेन छिड़कें।" },
+          { "en": "For neck blast, spray when the stem swells before the ear appears, and again as the ear starts to come out, if the label allows.", "hi": "बाली-झुलसे के लिए बूटिंग और बाली निकलने की शुरुआत में छिड़कें, यदि लेबल अनुमति दे।" },
+          { "en": "Do not blanket-spray; repeated use of one active leads to resistance.", "hi": "बिना वजह पूरे खेत में न छिड़कें; एक ही दवा बार-बार इस्तेमाल करने से प्रतिरोध बनता है।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Grow a blast-resistant variety suited to your area.", "hi": "अपने क्षेत्र के लिए उपयुक्त ब्लास्ट-प्रतिरोधी किस्म लगाएँ।" },
+        { "en": "Split nitrogen into three doses instead of one heavy application.", "hi": "नाइट्रोजन एक भारी खुराक की जगह तीन हिस्सों में दें।" },
+        { "en": "Use certified seed and destroy stubble after harvest.", "hi": "प्रमाणित बीज लें और कटाई के बाद ठूंठ नष्ट करें।" },
+        { "en": "Avoid late planting that pushes heading into humid weather.", "hi": "देर से रोपाई न करें, जिससे बाली उमस भरे मौसम में आ जाए।" }
+      ],
+      "expertHelp": {
+        "en": "If dark spots appear on the neck before the ear comes out, call your agriculture officer the same week. Blast at this stage can take most of the yield.",
+        "hi": "बाली आने से पहले गर्दन पर गहरे धब्बे दिखें तो उसी हफ़्ते कृषि अधिकारी को बताएँ। इस अवस्था में झुलसा ज़्यादातर उपज ले सकता है।"
+      }
+    },
+    {
+      "id": "rice-bacterial-leaf-blight",
+      "name": { "en": "Bacterial leaf blight", "hi": "जीवाणु पत्ती झुलसा" },
+      "pathogen": { "en": "Bacterium · Xanthomonas oryzae pv. oryzae", "hi": "जीवाणु · ज़ैंथोमोनास ओराइज़ी" },
+      "type": "bacterial",
+      "severity": "serious",
+      "summary": {
+        "en": "Leaf tips turn pale yellow, then straw-white and dry. It often appears after storms, flooding or heavy nitrogen, and can cause sudden wilting of young plants.",
+        "hi": "पत्तियों के सिरे हल्के पीले, फिर भूसे जैसे सफ़ेद और सूखे हो जाते हैं। यह अक्सर आँधी, बाढ़ या ज़्यादा नाइट्रोजन के बाद आता है और छोटे पौधों को अचानक मुरझा सकता है।"
+      },
+      "causes": {
+        "en": "Bacteria enter through wounds and leaf pores, then spread in irrigation water, wind-driven rain and by clipping seedling tips. Warm, humid weather and high nitrogen make it severe.",
+        "hi": "जीवाणु घावों और पत्ती के छिद्रों से घुसते हैं, फिर सिंचाई के पानी, हवा के साथ बारिश और पौध की नोक काटने से फैलते हैं। गर्म-उमस मौसम और ज़्यादा नाइट्रोजन इसे गंभीर बनाते हैं।"
+      },
+      "symptoms": {
+        "locations": ["leaves", "roots"],
+        "appearance": ["yellowing", "wilting"],
+        "colours": ["yellow", "white", "grey"],
+        "spread": "fast",
+        "weather": ["warm-humid"],
+        "watering": ["rain-fed", "irregular"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Drain the field and let it dry for a few days to slow movement through water.", "hi": "खेत का पानी निकालें और कुछ दिन सूखने दें ताकि पानी से फैलाव धीमा हो।" },
+          { "en": "Skip the next nitrogen dose; soft growth feeds the bacteria.", "hi": "नाइट्रोजन की अगली खुराक छोड़ें; नरम बढ़त जीवाणु को बढ़ाती है।" },
+          { "en": "Pull and bury badly infected clumps away from the field.", "hi": "बुरी तरह संक्रमित गुच्छे उखाड़कर खेत से दूर दबा दें।" },
+          { "en": "Keep irrigation water separate from infected plots.", "hi": "संक्रमित खेत का पानी दूसरे खेतों में न जाने दें।" }
+        ],
+        "chemical": [
+          { "en": "Spray copper oxychloride with streptocycline where registered; use the label dose.", "hi": "जहाँ अनुमति हो, कॉपर ऑक्सीक्लोराइड के साथ स्ट्रेप्टोसाइक्लिन छिड़कें; लेबल मात्रा लें।" },
+          { "en": "Spray in the evening and keep the water out of neighbouring fields.", "hi": "शाम को छिड़कें और पानी पड़ोसी खेतों में न बहने दें।" },
+          { "en": "Repeat only if new leaves keep showing streaks; do not exceed label sprays.", "hi": "नई पत्तियों पर धारियाँ दिखने पर ही दोहराएँ; लेबल से ज़्यादा छिड़काव न करें।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Choose a variety with known resistance to bacterial blight in your region.", "hi": "अपने क्षेत्र में जीवाणु झुलसे के लिए ज्ञात प्रतिरोध वाली किस्म चुनें।" },
+        { "en": "Do not clip seedling tips before transplanting.", "hi": "रोपाई से पहले पौध की नोक न काटें।" },
+        { "en": "Apply nitrogen in splits and include potash.", "hi": "नाइट्रोजन हिस्सों में दें और पोटाश भी शामिल करें।" },
+        { "en": "Drain fields after heavy storms and clean irrigation channels.", "hi": "भारी आँधी के बाद खेत का पानी निकालें और नहरें साफ़ रखें।" }
+      ],
+      "expertHelp": {
+        "en": "If half the field turns straw-coloured within a week, ask your extension office for help — losses can reach 30–50%.",
+        "hi": "अगर एक हफ़्ते में आधा खेत भूसे जैसा सफ़ेद हो जाए, तो विस्तार कार्यालय से मदद लें — नुकसान 30–50% तक हो सकता है।"
+      }
+    },
+    {
+      "id": "rice-sheath-blight",
+      "name": { "en": "Sheath blight", "hi": "म्यान झुलसा" },
+      "pathogen": { "en": "Fungus · Rhizoctonia solani", "hi": "कवक · राइज़ोक्टोनिया सोलानी" },
+      "type": "fungal",
+      "severity": "moderate",
+      "summary": {
+        "en": "Oval grey-green patches on the leaf sheath near the waterline. They creep upward and can rot the stem, so the ears end up empty or broken.",
+        "hi": "पानी की सतह के पास पत्ती की म्यान पर अंडाकार धूसर-हरे धब्बे। ये ऊपर फैलकर तना सड़ा सकते हैं, जिससे बालियाँ खाली या टूटी रह जाती हैं।"
+      },
+      "causes": {
+        "en": "The fungus survives in soil and stubble and floats on irrigation water. Dense planting, heavy nitrogen and continuous flooding help it move.",
+        "hi": "यह कवक मिट्टी और ठूंठ में रहता है और सिंचाई के पानी पर तैरता है। घनी रोपाई, ज़्यादा नाइट्रोजन और लगातार जलभराव इसे फैलाते हैं।"
+      },
+      "symptoms": {
+        "locations": ["stem", "leaves"],
+        "appearance": ["spots", "wilting"],
+        "colours": ["grey", "brown"],
+        "spread": "moderate",
+        "weather": ["warm-humid"],
+        "watering": ["irregular", "rain-fed"]
+      },
+      "treatment": {
+        "organic": [
+          { "en": "Drain the field for two to three days so the leaves can dry out.", "hi": "उमस भरी पत्ती-छतरी तोड़ने के लिए खेत का पानी दो-तीन दिन निकालें।" },
+          { "en": "Reduce nitrogen and avoid another heavy urea dose.", "hi": "नाइट्रोजन घटाएँ और यूरिया की एक और भारी खुराक न दें।" },
+          { "en": "Apply Trichoderma to soil or stubble where it is available.", "hi": "जहाँ उपलब्ध हो, मिट्टी या ठूंठ पर ट्राइकोडर्मा डालें।" },
+          { "en": "Remove floating debris and infected sheath pieces from the bunds.", "hi": "मेड़ों से तैरता कचरा और संक्रमित म्यान के टुकड़े हटाएँ।" }
+        ],
+        "chemical": [
+          { "en": "Spray validamycin or hexaconazole at the first spots, aiming at the leaf sheath.", "hi": "पहले धब्बों पर वैलिडामाइसिन या हेक्साकोनाज़ोल का छिड़काव पत्ती की म्यान पर करें।" },
+          { "en": "Repeat once after 10–14 days if the label permits.", "hi": "लेबल अनुमति दे तो 10–14 दिन बाद एक बार दोहराएँ।" }
+        ]
+      },
+      "prevention": [
+        { "en": "Plant with more space so the leaves dry between waterings.", "hi": "खुली दूरी पर रोपाई करें ताकि सिंचाई के बीच पत्तियाँ सूखें।" },
+        { "en": "Keep nitrogen balanced and add potash.", "hi": "नाइट्रोजन संतुलित रखें और पोटाश मिलाएँ।" },
+        { "en": "Rotate with pulses and clean bunds between seasons.", "hi": "दलहन के साथ फसल चक्र अपनाएँ और सीज़न के बीच मेड़ें साफ़ करें।" }
+      ],
+      "expertHelp": {
+        "en": "Get advice if the spots reach the top leaf before flowering — you can lose a lot of yield at that point.",
+        "hi": "अगर फूल आने से पहले धब्बे झंडा-पत्ती तक पहुँचें तो सलाह लें — उपज का नुकसान बड़ा हो सकता है।"
+      }
+    }
+  ]
+}
